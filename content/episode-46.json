@@ -1,0 +1,275 @@
+{
+  "visuals": [
+    {
+      "at": "agreed to buy M-C-I, the long-distance carrier",
+      "type": "tombstone",
+      "title": "The deal",
+      "kicker": "Agreed merger",
+      "name": "MCI",
+      "sub": "American long-distance carrier",
+      "lines": [
+        "Acquired by WorldCom in a deal worth $37bn",
+        "The combined group became MCI WorldCom"
+      ],
+      "date": "Agreed November 1997, closed 15 September 1998"
+    },
+    {
+      "at": "The Securities and Exchange Commission later said",
+      "type": "keynumbers",
+      "title": "WorldCom: the profit that wasn't",
+      "items": [
+        { "value": "$2.39bn", "label": "reported profit before tax, 2001" },
+        { "value": "−$622m", "label": "the real figure, according to the SEC", "approx": true },
+        { "value": "−$578m", "label": "the real figure for Q1 2002, reported as a $240m profit" },
+        { "value": "$3.8bn", "label": "costs treated as investment, disclosed June 2002", "approx": true },
+        { "value": "$107bn", "label": "assets listed in the bankruptcy filing, 21 July 2002" }
+      ],
+      "note": "The line costs were real payments. Only their label changed."
+    },
+    {
+      "at": "A payment for line costs belongs in operating cash flow",
+      "type": "table",
+      "title": "Same payment, different section",
+      "columns": ["", "Booked as an expense", "Booked as investment"],
+      "align": ["left", "left", "left"],
+      "rows": [
+        ["Profit", "Falls at once", "Falls slowly, through depreciation"],
+        ["Operating cash flow", "Falls", "Unchanged"],
+        ["Investing cash flow", "Unchanged", "Falls: counted as capex"],
+        ["Free cash flow", "Falls", "Falls by the same amount"]
+      ],
+      "highlight": 1,
+      "highlightLabel": "where WorldCom looked stronger"
+    },
+    {
+      "at": "Three more. Working capital, leases, and labels",
+      "type": "table",
+      "title": "Why cash can beat profit",
+      "columns": ["Reason", "How it works", "Healthy?"],
+      "align": ["left", "left", "left"],
+      "rows": [
+        ["Depreciation", "Added back; the cheque was written when the machine was bought", "Yes, if you take off capex"],
+        ["Working capital", "Collect sooner, pay later, hold less stock; factoring, supply chain finance", "Often a one-off"],
+        ["Leases", "Since IFRS 16, lease repayments sit in financing", "Accounting only"],
+        ["Labels", "Running costs capitalised: software, contract costs", "Sometimes proper; check"]
+      ]
+    },
+    {
+      "at": "Compare it with free cash flow",
+      "type": "formula",
+      "title": "Compare profit with this",
+      "formula": "Free cash flow = operating cash flow − capital expenditure",
+      "note": "Not operating cash flow alone: it adds back depreciation but leaves out the spending that depreciation stands for."
+    },
+    {
+      "at": "Of the ninety, thirty is depreciation added back",
+      "type": "waterfall",
+      "title": "Harbour: from operating cash flow to cash a buyer can count on",
+      "unit": "€m",
+      "steps": [
+        { "label": "Operating cash flow", "value": 90, "kind": "total" },
+        { "label": "Capital expenditure", "value": 30, "kind": "subtract" },
+        { "label": "Lease payments (in financing)", "value": 10, "kind": "subtract" },
+        { "label": "One-off working capital release", "value": 20, "kind": "subtract" },
+        { "label": "Repeatable free cash flow", "value": 30, "kind": "total" }
+      ],
+      "note": "Hypothetical company. Net profit was €40m. The working capital release: €10m of receivables sold, €10m from paying suppliers in 90 days instead of 60."
+    },
+    {
+      "at": "Conversion of seventy-five percent",
+      "type": "bars",
+      "title": "Harbour's cash conversion, two ways",
+      "unit": "%",
+      "items": [
+        { "label": "Sellers: operating cash flow ÷ profit (90 ÷ 40)", "value": 225 },
+        { "label": "Buyer: repeatable free cash flow ÷ profit (30 ÷ 40)", "value": 75 }
+      ]
+    },
+    {
+      "at": "Four checks. Look at five years",
+      "type": "steps",
+      "title": "Four checks when cash beats profit",
+      "items": [
+        { "label": "Five years, not one", "detail": "Working capital swings reverse" },
+        { "label": "Capex against depreciation", "detail": "Well above, year after year: ask what's being capitalised" },
+        { "label": "Track the days", "detail": "How long customers take to pay, and how long suppliers wait" },
+        { "label": "Read the notes", "detail": "Factoring and supplier finance" }
+      ]
+    },
+    {
+      "at": "Two slips. Profit before tax falls by ten",
+      "type": "table",
+      "title": "Depreciation up €10m, tax at 25%",
+      "columns": ["Statement", "Effect"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Income statement", "Profit before tax −10, tax −2.5, net profit −7.5"],
+        ["Cash flow statement", "Net profit −7.5, add back depreciation +10: cash +2.5"],
+        ["Balance sheet", "Fixed assets −10, cash +2.5; retained earnings −7.5"]
+      ],
+      "note": "Both sides of the balance sheet fall by 7.5."
+    },
+    {
+      "at": "agreed to buy Vesuvius",
+      "type": "tombstone",
+      "title": "Deal of the day",
+      "kicker": "Recommended acquisition, cash and shares",
+      "name": "Vesuvius",
+      "sub": "London-listed refractories maker: 2025 revenue £1.8bn, about 11,000 employees",
+      "lines": [
+        "To be acquired by RHI Magnesita (Vienna; 2025 revenue €3.37bn)"
+      ],
+      "date": "Announced 30 November 2026"
+    },
+    {
+      "at": "four hundred and seventy pence in cash",
+      "type": "keynumbers",
+      "title": "Vesuvius: the price",
+      "items": [
+        { "value": "470p + 0.028", "label": "cash plus new RHI Magnesita shares, per Vesuvius share" },
+        { "value": "549p", "label": "value at RHI's price on 28 September, before the talks became public", "approx": true },
+        { "value": "47%", "label": "premium", "approx": true },
+        { "value": "£1.38bn", "label": "equity value", "approx": true },
+        { "value": "£1.94bn", "label": "enterprise value", "approx": true }
+      ],
+      "note": "About 542p at Friday's price. Cevian, holding about 23% of Vesuvius, has committed its support."
+    },
+    {
+      "at": "Pounds over pounds",
+      "type": "table",
+      "title": "Three multiples, one deal",
+      "columns": ["Calculation", "Multiple"],
+      "align": ["left", "right"],
+      "rows": [
+        ["€2.26bn ÷ £218m (mixes currencies)", "10.4x"],
+        ["£1.94bn ÷ £218m adjusted EBITDA, 12 months to June", "8.9x"],
+        ["Including €160m a year of net cost savings", "5.4x"]
+      ],
+      "highlight": 1,
+      "highlightLabel": "what shareholders are paid on",
+      "note": "The savings are expected by the end of the third year, with about €165m of one-off costs."
+    },
+    {
+      "at": "R-H-I expects net debt of about four times",
+      "type": "keynumbers",
+      "title": "The cash flow side of the deal",
+      "items": [
+        { "value": "4x", "label": "net debt to adjusted EBITDA at completion", "approx": true },
+        { "value": "<3x", "label": "the target, within 24 months" },
+        { "value": ">90%", "label": "cash flow conversion target" }
+      ],
+      "note": "EBITDA doesn't repay debt. Free cash flow does, after capex, interest, tax and leases."
+    },
+    {
+      "at": "Cash conversion has no standard definition",
+      "type": "table",
+      "title": "\"Cash conversion\": same words, different sums",
+      "columns": ["Numerator", "Denominator"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Free cash flow", "Net profit"],
+        ["Operating cash flow", "EBITDA"],
+        ["EBITDA minus capex", "EBITDA"]
+      ],
+      "note": "The announcement doesn't define RHI's target. Check the annual report before you quote it."
+    },
+    {
+      "at": "Quiz. For you listening",
+      "type": "quizcall",
+      "title": "Quiz",
+      "text": "Five questions. Answer along on the cards below the transcript, then hear Marco's answers."
+    }
+  ],
+  "quiz": {
+    "pause_at": "Pause here if you want to think it through",
+    "answers_at": "Answers.",
+    "questions": [
+      {
+        "id": "q1",
+        "q": "Harbour has operating cash flow of €90m, capex of €30m, lease repayments of €10m in financing and €20m of one-off working capital. What free cash flow can a buyer count on?",
+        "options": [
+          { "id": "a", "text": "€60m" },
+          { "id": "b", "text": "€30m" },
+          { "id": "c", "text": "€50m" },
+          { "id": "d", "text": "€90m" }
+        ],
+        "correct": "b",
+        "explain": "€90m minus €30m of capex, €10m of lease payments and €20m of working capital that won't happen again. €60m stops after capex; €50m forgets the one-off working capital.",
+        "explain_at": "Thirty million of free cash flow the buyer can count on"
+      },
+      {
+        "id": "q2",
+        "q": "A company records €10m of running costs as capital expenditure. What happens to operating cash flow and free cash flow?",
+        "options": [
+          { "id": "a", "text": "Operating cash flow up €10m, free cash flow unchanged" },
+          { "id": "b", "text": "Operating cash flow and free cash flow both up €10m" },
+          { "id": "c", "text": "Operating cash flow and free cash flow both unchanged" },
+          { "id": "d", "text": "Operating cash flow unchanged, free cash flow up €10m" }
+        ],
+        "correct": "a",
+        "explain": "The same payment moves from operating into investing. Operating cash flow looks better, but free cash flow takes off capex, so it doesn't change.",
+        "explain_at": "Call it investment, and the same payment becomes capital expenditure"
+      },
+      {
+        "id": "q3",
+        "q": "Depreciation rises by €10m, with tax at 25%. What happens to cash?",
+        "options": [
+          { "id": "a", "text": "No change" },
+          { "id": "b", "text": "Down €7.5m" },
+          { "id": "c", "text": "Down €10m" },
+          { "id": "d", "text": "Up €2.5m" }
+        ],
+        "correct": "d",
+        "explain": "Depreciation isn't cash, but it cuts the tax bill by €2.5m. Net profit falls €7.5m, add back €10m of depreciation: cash up €2.5m.",
+        "explain_at": "And cash goes up by two and a half"
+      },
+      {
+        "id": "q4",
+        "q": "Vesuvius has an enterprise value of about £1.94bn and adjusted EBITDA of £218m. What's the multiple?",
+        "options": [
+          { "id": "a", "text": "About 10.4x" },
+          { "id": "b", "text": "About 5.4x" },
+          { "id": "c", "text": "About 8.9x" },
+          { "id": "d", "text": "About 11.3x" }
+        ],
+        "correct": "c",
+        "explain": "£1.94bn ÷ £218m ≈ 8.9x. 10.4x divides the euro enterprise value by pounds of EBITDA; 5.4x includes the buyer's savings.",
+        "explain_at": "Pounds over pounds"
+      },
+      {
+        "id": "q5",
+        "q": "Under IFRS 16, where does the repayment of a lease sit in the cash flow statement?",
+        "options": [
+          { "id": "a", "text": "Operating" },
+          { "id": "b", "text": "Financing" },
+          { "id": "c", "text": "Investing" },
+          { "id": "d", "text": "Split between operating and investing" }
+        ],
+        "correct": "b",
+        "explain": "The repayment sits in financing; the interest can sit in operating or financing. That's why operating cash flow rose for companies that rent.",
+        "explain_at": "The repayment of the lease sits in financing"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Recommended acquisition of Vesuvius plc (RHI Magnesita Rule 2.7 announcement, 30 November 2026, EQS)",
+      "url": "https://www.eqs-news.com/news/corporate/recommended-acquisition-of-vesuvius-plc/18b53c9d-95d1-423b-96bd-0bbc20c21f57_en"
+    },
+    {
+      "label": "SEC v. WorldCom, amended complaint (SEC)",
+      "url": "https://www.sec.gov/litigation/complaints/comp17783.htm"
+    },
+    {
+      "label": "SEC charges WorldCom with $3.8 billion fraud (litigation release 17588, 27 June 2002, SEC)",
+      "url": "https://www.sec.gov/litigation/litreleases/lr-17588"
+    },
+    {
+      "label": "WorldCom files for bankruptcy (PBS NewsHour)",
+      "url": "https://www.pbs.org/newshour/economy/business-july-dec02-worldcom_07-2"
+    }
+  ],
+  "chapters": {
+    "concept_at": "isn't cash above profit normal"
+  }
+}
