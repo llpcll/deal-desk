@@ -17,7 +17,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <copyright>The Deal Desk. AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 06:59:57 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:06:34 +0100</lastBuildDate>
+    <item>
+      <title>47. When the model balances, or what Vista paid for Tibco's share count</title>
+      <description>In twenty fourteen a spreadsheet counted four million Tibco shares twice, and every sum still worked. This time round, the three statements together: when the model balances, how you know it's right. Then Koç Holding buys most of Güntner. Transcript, visuals and quiz: https://llpcll.github.io/deal-desk/episode-47/ AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</description>
+      <content:encoded><![CDATA[<p>In twenty fourteen a spreadsheet counted four million Tibco shares twice, and every sum still worked. This time round, the three statements together: when the model balances, how you know it&#x27;s right. Then Koç Holding buys most of Güntner.</p><p>Transcript, visuals and the interactive quiz: <a href="https://llpcll.github.io/deal-desk/episode-47/">https://llpcll.github.io/deal-desk/episode-47/</a></p><p>AI-voiced: Marco and Sofia are fictional characters with AI-generated voices. Voices by Google Gemini.</p><p>Sources:</p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1085280/000119312514427486/d829865dex991.htm">In re TIBCO Software Inc. Stockholders Litigation: Delaware Court of Chancery opinion, November 2014 (SEC filing)</a></li><li><a href="https://bebeez.eu/2026/12/07/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group/">Koç Holding signs agreement to acquire a majority stake in Güntner Group (press release, 7 December 2026, via BeBeez)</a></li><li><a href="https://www.uscmarkets.com/haberler/kchol-guntner-group-pay-alim-satim-sozlesmesi-aralik-2026">KCHOL signs €1.685bn share purchase agreement for Güntner Group: summary of the KAP filing (USC Markets, in Turkish)</a></li><li><a href="https://hlc.com/en/news/hogan-lovells-cadwalader-advises-koc-holding-on-its-acquisition-of-a-75-stake-in-guntner-group-gmbh-based-on-an-equity-value-of-1685-billion">Hogan Lovells Cadwalader advises Koç Holding on its acquisition of a 75% stake in Güntner Group</a></li></ul>]]></content:encoded>
+      <link>https://llpcll.github.io/deal-desk/episode-47/</link>
+      <guid isPermaLink="false">deal-desk-episode-47</guid>
+      <pubDate>Mon, 14 Dec 2026 09:06:34 +0100</pubDate>
+      <enclosure url="https://llpcll.github.io/deal-desk/audio/episode-47.mp3" length="8816240" type="audio/mpeg"/>
+      <itunes:author>The Deal Desk</itunes:author>
+      <itunes:duration>735</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>47</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://llpcll.github.io/deal-desk/cover.jpg"/>
+      <podcast:chapters url="https://llpcll.github.io/deal-desk/chapters/episode-47.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>46. Is the cash real, or where WorldCom put its running costs</title>
       <description>WorldCom bought M-C-I for thirty-seven billion dollars, then booked billions of running costs as investment. This time round, the cash flow statement: when cash looks better than profit, how you tell whether it's real. Then R-H-I Magnesita bids for Vesuvius. Transcript, visuals and quiz: https://llpcll.github.io/deal-desk/episode-46/ AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</description>

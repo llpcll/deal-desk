@@ -1,0 +1,251 @@
+{
+  "visuals": [
+    {
+      "at": "Tibco announced it would be bought by Vista Equity Partners",
+      "type": "tombstone",
+      "title": "The deal",
+      "kicker": "Agreed take-private",
+      "name": "Vista Equity Partners / Tibco",
+      "sub": "Californian software company, bought for $24 a share in cash",
+      "lines": [
+        "About $4.3bn including net debt",
+        "Equity meant to be worth about $4.24bn"
+      ],
+      "date": "Announced 29 September 2014"
+    },
+    {
+      "at": "Equity value is the price per share times the number of shares",
+      "type": "formula",
+      "title": "Where the error sat",
+      "formula": "Equity value = price per share × number of shares",
+      "note": "Tibco's table of shares and employee awards, sent to bidders by Goldman Sachs, counted about 4.1 million unvested restricted shares twice."
+    },
+    {
+      "at": "With the shares counted once",
+      "type": "keynumbers",
+      "title": "Tibco: one table, counted twice",
+      "items": [
+        { "value": "4.1m", "label": "unvested restricted shares counted twice", "approx": true },
+        { "value": "$4.24bn", "label": "equity value the deal was meant to have", "approx": true },
+        { "value": "$4.14bn", "label": "equity value with the shares counted once", "approx": true },
+        { "value": "$100m", "label": "the gap, roughly 58 cents a share", "approx": true }
+      ],
+      "note": "Spotted on 5 October 2014, eight days after signing. The Delaware court refused to stop the vote, which went ahead at $24 a share."
+    },
+    {
+      "at": "Three layers. First, the ties.",
+      "type": "steps",
+      "title": "Three layers of checks",
+      "items": [
+        { "label": "Ties", "detail": "Balance sheet balances every year; closing cash on the cash flow statement equals balance sheet cash" },
+        { "label": "Roll-forwards", "detail": "Opening retained earnings + net profit − dividends = closing; same for fixed assets and debt" },
+        { "label": "Sense checks", "detail": "Growth, margins, tax rate, days customers take to pay" }
+      ],
+      "note": "The first two test the wiring. Only the third tests the numbers."
+    },
+    {
+      "at": "Now an analyst types receivables at ten percent of revenue",
+      "type": "table",
+      "title": "Harbour next year: one keystroke",
+      "columns": ["€m", "Receivables at 20%", "Typed at 10%"],
+      "align": ["left", "right", "right"],
+      "rows": [
+        ["Revenue", "550", "550"],
+        ["Receivables", "110", "55"],
+        ["Change in receivables", "+10", "−45"],
+        ["Cash effect", "−10", "+45"],
+        ["Days customers take to pay", "about 73", "about 37"]
+      ],
+      "highlight": 3,
+      "highlightLabel": "€55m of cash that doesn't exist",
+      "note": "Hypothetical company. This year: revenue €500m, receivables €100m. The balance check passes in both columns."
+    },
+    {
+      "at": "Push depreciation up ten million",
+      "type": "formula",
+      "title": "Flex test",
+      "formula": "Depreciation +10 at 25% tax → cash +2.5",
+      "note": "Change one input and check the output moves the right way, by the right amount."
+    },
+    {
+      "at": "Then look at the size of the gap",
+      "type": "table",
+      "title": "Reading an imbalance",
+      "columns": ["The gap", "Likely cause"],
+      "align": ["left", "left"],
+      "rows": [
+        ["First year it appears", "Where to look: later years inherit the error"],
+        ["Equals a number in the model", "That line is missing a link"],
+        ["Exactly twice a number", "A flipped sign: added instead of taken off"]
+      ],
+      "note": "Never type the difference into a plug."
+    },
+    {
+      "at": "interest depends on debt, debt depends on the cash left over",
+      "type": "table",
+      "title": "The interest circularity: two fixes",
+      "columns": ["Fix", "Trade-off"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Iterative calculation, with an on-off switch", "Keeps interest on average debt; the switch breaks the loop if the model blows up"],
+        ["Interest on opening debt", "Removes the loop, at a small cost in accuracy"]
+      ]
+    },
+    {
+      "at": "Koç Holding, the Turkish conglomerate, announced",
+      "type": "tombstone",
+      "title": "Deal of the day",
+      "kicker": "Agreed acquisition of a 75% stake",
+      "name": "Güntner",
+      "sub": "German maker of cooling systems: nearly 7,000 employees, factories in five countries",
+      "lines": [
+        "75% to be acquired by Koç Holding (Turkey)",
+        "Seller A-HEAT keeps 25%"
+      ],
+      "date": "Announced 7 December 2026"
+    },
+    {
+      "at": "Koç's filing in Istanbul gives the funding",
+      "type": "table",
+      "title": "Güntner: sources and uses",
+      "columns": ["", "€m"],
+      "align": ["left", "right"],
+      "rows": [
+        ["Equity value, 100% of shares", "1,685"],
+        ["Acquisition loan (Morgan Stanley, MUFG, ING)", "650"],
+        ["Left after the loan", "1,035"],
+        ["Koç: 75% of what's left", "776.25"],
+        ["Goes with A-HEAT's 25%", "about 259"]
+      ],
+      "highlight": 3,
+      "highlightLabel": "it ties",
+      "note": "Excludes transaction costs: sources and uses can balance and still leave out the advisers' bill."
+    },
+    {
+      "at": "Third trap. The announcement calls",
+      "type": "table",
+      "title": "Which multiple is 13.5x?",
+      "columns": ["Calculation", "Result"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Equity value ÷ EBITDA: €1.685bn ÷ €125m", "About 13.5x"],
+        ["Enterprise value ÷ EBITDA", "Needs net debt, not disclosed"]
+      ],
+      "highlight": 0,
+      "highlightLabel": "what the numbers support",
+      "note": "EBITDA belongs to lenders and shareholders together, so it goes with enterprise value."
+    },
+    {
+      "at": "Revenue for the year to November twenty twenty-five",
+      "type": "table",
+      "title": "Güntner: does the forecast hang together?",
+      "columns": ["", "Year to Nov 2025", "Year to Nov 2026 (expected)"],
+      "align": ["left", "right", "right"],
+      "rows": [
+        ["Revenue", "€683m", "about €920m"],
+        ["Revenue growth", "", "about 35%"],
+        ["EBITDA growth", "", "33%, to about €125m"],
+        ["EBITDA margin", "a little under 14%", "a little under 14%"]
+      ],
+      "note": "Both years unaudited; the second includes only eleven months of actual results. Completion expected in the first half of 2027, subject to A-HEAT shareholder and competition approvals."
+    },
+    {
+      "at": "Quiz. For you listening",
+      "type": "quizcall",
+      "title": "Quiz",
+      "text": "Five questions. Answer along on the cards below the transcript, then hear Marco's answers."
+    }
+  ],
+  "quiz": {
+    "pause_at": "Pause here if you want to think it through",
+    "answers_at": "Answers.",
+    "questions": [
+      {
+        "id": "q1",
+        "q": "Harbour's revenue rises from €500m to €550m. Receivables should stay at 20% of revenue, but the model uses 10%. By how much does it overstate cash?",
+        "options": [
+          { "id": "a", "text": "€45m" },
+          { "id": "b", "text": "€55m" },
+          { "id": "c", "text": "€10m" },
+          { "id": "d", "text": "€110m" }
+        ],
+        "correct": "b",
+        "explain": "The right answer was €10m going out; the model shows €45m coming in. The gap is €55m.",
+        "explain_at": "By fifty-five. The right answer was ten going out"
+      },
+      {
+        "id": "q2",
+        "q": "Your model is out of balance by exactly twice the value of one line. What's the most likely cause?",
+        "options": [
+          { "id": "a", "text": "That line has no link to the balance sheet" },
+          { "id": "b", "text": "A plug was typed into other liabilities" },
+          { "id": "c", "text": "An interest circular reference" },
+          { "id": "d", "text": "A flipped sign on that line" }
+        ],
+        "correct": "d",
+        "explain": "Something was added that should have been taken off, so the gap is double. A gap equal to the line points to a missing link instead.",
+        "explain_at": "If it's exactly twice a number, a sign is flipped"
+      },
+      {
+        "id": "q3",
+        "q": "Your three statement model balances in every year. What does that prove?",
+        "options": [
+          { "id": "a", "text": "The statements agree with each other" },
+          { "id": "b", "text": "The forecast assumptions are realistic" },
+          { "id": "c", "text": "The share count has been checked" },
+          { "id": "d", "text": "The model contains no plugs" }
+        ],
+        "correct": "a",
+        "explain": "Balancing proves consistency, not truth. A plug can make a model balance, and a typo in growth balances perfectly.",
+        "explain_at": "The balance check proves the statements agree with each other"
+      },
+      {
+        "id": "q4",
+        "q": "Koç values all of Güntner's shares at €1.685bn, and Güntner expects EBITDA of about €125m. What is 13.5x?",
+        "options": [
+          { "id": "a", "text": "Enterprise value over EBITDA" },
+          { "id": "b", "text": "Equity value over revenue" },
+          { "id": "c", "text": "Equity value over EBITDA" },
+          { "id": "d", "text": "Enterprise value over revenue" }
+        ],
+        "correct": "c",
+        "explain": "€1.685bn is an equity value. An EV multiple needs Güntner's net debt, which wasn't disclosed.",
+        "explain_at": "So thirteen and a half is equity value over EBITDA"
+      },
+      {
+        "id": "q5",
+        "q": "Interest on average debt creates a circular reference. How do you deal with it?",
+        "options": [
+          { "id": "a", "text": "Delete it, since Excel flags it as an error" },
+          { "id": "b", "text": "Iterate with a switch, or use opening debt" },
+          { "id": "c", "text": "Plug the difference into other liabilities" },
+          { "id": "d", "text": "Charge interest on closing debt instead" }
+        ],
+        "correct": "b",
+        "explain": "The loop is real: interest depends on debt, debt on cash, cash on interest. Iterative calculation with an on-off switch keeps it; interest on opening debt removes it. Closing debt is still circular.",
+        "explain_at": "Either use iterative calculation"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "In re TIBCO Software Inc. Stockholders Litigation: Delaware Court of Chancery opinion, November 2014 (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1085280/000119312514427486/d829865dex991.htm"
+    },
+    {
+      "label": "Koç Holding signs agreement to acquire a majority stake in Güntner Group (press release, 7 December 2026, via BeBeez)",
+      "url": "https://bebeez.eu/2026/12/07/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group/"
+    },
+    {
+      "label": "KCHOL signs €1.685bn share purchase agreement for Güntner Group: summary of the KAP filing (USC Markets, in Turkish)",
+      "url": "https://www.uscmarkets.com/haberler/kchol-guntner-group-pay-alim-satim-sozlesmesi-aralik-2026"
+    },
+    {
+      "label": "Hogan Lovells Cadwalader advises Koç Holding on its acquisition of a 75% stake in Güntner Group",
+      "url": "https://hlc.com/en/news/hogan-lovells-cadwalader-advises-koc-holding-on-its-acquisition-of-a-75-stake-in-guntner-group-gmbh-based-on-an-equity-value-of-1685-billion"
+    }
+  ],
+  "chapters": {
+    "concept_at": "If it balances, everything links"
+  }
+}
