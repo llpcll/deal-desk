@@ -1,0 +1,252 @@
+{
+  "visuals": [
+    {
+      "at": "Westinghouse, the American nuclear company, agreed to buy Stone and Webster",
+      "type": "tombstone",
+      "title": "The deal",
+      "kicker": "Agreed acquisition",
+      "name": "Westinghouse / Stone & Webster",
+      "sub": "Nuclear construction business of Chicago Bridge & Iron, building two projects for Westinghouse in Georgia and South Carolina",
+      "lines": [
+        "Price: $0, plus the projects' liabilities",
+        "Closed 31 December 2015"
+      ],
+      "date": "Agreed October 2015"
+    },
+    {
+      "at": "The zero assumed Stone and Webster would hand over net working capital",
+      "type": "keynumbers",
+      "title": "A price of zero, and a fight over billions",
+      "items": [
+        { "value": "$0", "label": "price before the adjustment" },
+        { "value": "$1.174bn", "label": "target net working capital, the peg" },
+        { "value": "$428m", "label": "owed to Chicago Bridge & Iron, by its calculation", "approx": true },
+        { "value": "$2.15bn", "label": "owed to Westinghouse, by its calculation" }
+      ],
+      "note": "In June 2017 the Delaware Supreme Court held the true-up was a narrow remedy: it measures working capital the agreed way and can't reopen claims the buyer had given up."
+    },
+    {
+      "at": "Three things, all legal. Chase customers to pay early.",
+      "type": "steps",
+      "title": "How a seller squeezes working capital",
+      "items": [
+        { "label": "Collect early", "detail": "Chase customers to pay before they normally would" },
+        { "label": "Pay late", "detail": "Stretch payments to suppliers" },
+        { "label": "Run stock down", "detail": "Hold less inventory than the business needs" }
+      ],
+      "note": "Each turns working capital into cash. In a cash free, debt free deal, that cash goes to the seller at closing."
+    },
+    {
+      "at": "In the months before completion, receivables fall to eighty-five",
+      "type": "table",
+      "title": "Harbour: the squeeze before completion",
+      "columns": ["€m", "Normal", "At completion"],
+      "align": ["left", "right", "right"],
+      "rows": [
+        ["Receivables", "100", "85"],
+        ["Stock", "60", "50"],
+        ["Payables", "−80", "−85"],
+        ["Net working capital", "80", "50"]
+      ],
+      "highlight": 3,
+      "highlightLabel": "€30m turned into cash for the seller",
+      "note": "Hypothetical company. Enterprise value agreed at €600m, cash free, debt free."
+    },
+    {
+      "at": "With a peg. The contract sets a normal level of working capital",
+      "type": "formula",
+      "title": "The working capital peg",
+      "formula": "Price adjustment = working capital at completion − peg = 50 − 80 = −€30m",
+      "note": "Below the peg, the price falls by the shortfall; above it, the price rises. The seller gives back through the price the €30m it took out as cash."
+    },
+    {
+      "at": "So the peg is usually the average of the last twelve months",
+      "type": "table",
+      "title": "Where to set the peg",
+      "columns": ["Peg on", "Problem"],
+      "align": ["left", "left"],
+      "rows": [
+        ["The figure on signing day", "Seasons, and the seller can tidy up before it"],
+        ["Twelve-month average, one-offs out", "Normalised working capital: the usual answer"]
+      ],
+      "highlight": 1,
+      "highlightLabel": "usual",
+      "note": "Every million on the peg is a million on the price."
+    },
+    {
+      "at": "Some things look like working capital but behave like debt",
+      "type": "steps",
+      "title": "Debt-like items: taken off the price, euro for euro",
+      "items": [
+        { "label": "Overdue supplier invoices", "detail": "Catches a stretch the twelve-month average would carry" },
+        { "label": "Bonuses earned but not yet paid", "detail": "Owed for work already done" },
+        { "label": "Cash customers paid in advance", "detail": "The work is still to be delivered" }
+      ]
+    },
+    {
+      "at": "The other way to set a price. Both sides agree a price on a balance sheet from a past date",
+      "type": "table",
+      "title": "Completion accounts or locked box?",
+      "columns": ["", "Completion accounts", "Locked box"],
+      "align": ["left", "left", "left"],
+      "rows": [
+        ["Price set on", "Balance sheet at completion", "Balance sheet at a past date"],
+        ["True-up afterwards", "Yes, against the peg", "No"],
+        ["Buyer protected by", "The adjustment", "No leakage: no dividends, fees or payments outside the normal course"],
+        ["Buyer's risk", "The true-up only measures the agreed way", "A tidied locked box balance sheet; only diligence catches it"]
+      ]
+    },
+    {
+      "at": "At sixty days, Harbour owes suppliers eighty million",
+      "type": "table",
+      "title": "Harbour: suppliers stretched from 60 to 90 days",
+      "columns": ["Payment terms", "Payables, €m"],
+      "align": ["left", "right"],
+      "rows": [
+        ["60 days", "80"],
+        ["90 days", "120"],
+        ["Cash borrowed from suppliers", "40"]
+      ],
+      "highlight": 2,
+      "highlightLabel": "treat as debt-like, or peg on normal terms",
+      "note": "Earnings didn't change, so the multiple is the wrong tool. Fix it in euros."
+    },
+    {
+      "at": "B-P agreed to sell its North Sea business to Serica Energy",
+      "type": "tombstone",
+      "title": "Deal of the day",
+      "kicker": "Agreed acquisition",
+      "name": "Serica Energy / bp North Sea business",
+      "sub": "Interests in three production hubs, including Clair and Schiehallion, west of Shetland",
+      "lines": [
+        "Up to $3.6bn, including contingent payments",
+        "About 80,000 boe a day net expected in 2026; about 1,000 staff in scope to transfer"
+      ],
+      "date": "Announced 13 December 2026"
+    },
+    {
+      "at": "Up to three point six billion dollars",
+      "type": "table",
+      "title": "Serica / bp: what's firm and what isn't",
+      "columns": ["", "$bn"],
+      "align": ["left", "right"],
+      "rows": [
+        ["At completion (including $50m deposit paid on signing)", "2.45"],
+        ["Contingent on production and project milestones", "up to 1.15"],
+        ["Headline price", "up to 3.6"],
+        ["Decommissioning provisions taken on", "about 1.3"]
+      ],
+      "highlight": 0,
+      "highlightLabel": "the firm part",
+      "note": "Decommissioning behaves like debt; Serica expects about three quarters of it after 2040."
+    },
+    {
+      "at": "The effective date is the first of July twenty twenty-six",
+      "type": "steps",
+      "title": "Serica / bp: the locked box idea",
+      "items": [
+        { "label": "1 July 2026: effective date", "detail": "Economically, Serica owns the interests from here" },
+        { "label": "13 December 2026: signing", "detail": "bp keeps running the fields, committed to operating safely and reliably" },
+        { "label": "By end of 2027: completion", "detail": "Interim cash flows credited to Serica; subject to approvals and customary closing adjustments" }
+      ]
+    },
+    {
+      "at": "Quiz. For you listening",
+      "type": "quizcall",
+      "title": "Quiz",
+      "text": "Five questions. Answer along on the cards below the transcript, then hear Marco's answers."
+    }
+  ],
+  "quiz": {
+    "pause_at": "Pause here if you want to think it through",
+    "answers_at": "Answers. One:",
+    "questions": [
+      {
+        "id": "q1",
+        "q": "Harbour agrees an enterprise value of €600m, cash free and debt free, with a working capital peg of €80m. At completion, working capital is €50m. What happens to the price?",
+        "options": [
+          { "id": "a", "text": "It falls by €80m" },
+          { "id": "b", "text": "It rises by €30m" },
+          { "id": "c", "text": "It falls by €30m" },
+          { "id": "d", "text": "It falls by €50m" }
+        ],
+        "correct": "c",
+        "explain": "€50m against a peg of €80m is a €30m shortfall, which cancels the €30m the seller took out as cash.",
+        "explain_at": "One: the price falls by thirty million euros"
+      },
+      {
+        "id": "q2",
+        "q": "Why is the peg usually a twelve-month average, rather than the figure on the signing date?",
+        "options": [
+          { "id": "a", "text": "Seasons, and tidying before the sale" },
+          { "id": "b", "text": "Accounting rules require an annual figure" },
+          { "id": "c", "text": "It makes the price higher for the seller" },
+          { "id": "d", "text": "The signing date figure isn't audited" }
+        ],
+        "correct": "a",
+        "explain": "Working capital moves with the seasons, and the seller knows the signing date and can tidy up before it.",
+        "explain_at": "Two: seasons, and tidying before the sale"
+      },
+      {
+        "id": "q3",
+        "q": "In a locked box deal, which of these counts as leakage?",
+        "options": [
+          { "id": "a", "text": "Working capital squeezed before the locked box date" },
+          { "id": "b", "text": "Normal-course supplier payments after the locked box date" },
+          { "id": "c", "text": "Customers paying on usual terms after the locked box date" },
+          { "id": "d", "text": "A dividend paid to the seller after the locked box date" }
+        ],
+        "correct": "d",
+        "explain": "Leakage is value going to the seller after the locked box date. A squeeze before it isn't leakage; diligence has to catch it.",
+        "explain_at": "Three: the dividend"
+      },
+      {
+        "id": "q4",
+        "q": "A seller stretched supplier payments from 60 days to 90, lifting payables from €80m to €120m. How should the buyer deal with it?",
+        "options": [
+          { "id": "a", "text": "Lower the valuation multiple" },
+          { "id": "b", "text": "Treat the stretch as debt-like" },
+          { "id": "c", "text": "Ignore it, since earnings didn't change" },
+          { "id": "d", "text": "Switch to a locked box" }
+        ],
+        "correct": "b",
+        "explain": "It's a cash problem, so fix it in euros: treat the €40m as a debt-like item, or set the peg on normal payment terms.",
+        "explain_at": "Four: in euros, not in the multiple"
+      },
+      {
+        "id": "q5",
+        "q": "Serica's deal has an effective date of 1 July 2026. Who gets the cash the fields produce before completion?",
+        "options": [
+          { "id": "a", "text": "Serica" },
+          { "id": "b", "text": "bp" },
+          { "id": "c", "text": "Split equally between them" },
+          { "id": "d", "text": "The UK government" }
+        ],
+        "correct": "a",
+        "explain": "Economically Serica has owned the interests since the effective date, so the interim cash flows are credited to it at completion.",
+        "explain_at": "Five: Serica. The interim cash flows are credited to it"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Chicago Bridge & Iron Co. N.V. v. Westinghouse Electric Co.: Delaware Supreme Court opinion, June 2017",
+      "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=258840"
+    },
+    {
+      "label": "bp agrees sale of North Sea business to Serica Energy (bp press release, 13 December 2026)",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"
+    },
+    {
+      "label": "Serica Energy: acquisition of bp's North Sea business (announcement, 13 December 2026)",
+      "url": "https://www.serica-energy.com/media/zphbcvte/serica-acquisition-of-bps-north-sea-business-final.pdf"
+    },
+    {
+      "label": "Delaware Supreme Court reverses Chancellor's Chicago Bridge ruling (Harvard Law School Forum on Corporate Governance)",
+      "url": "https://corpgov.law.harvard.edu/2017/09/06/delaware-supreme-court-reverses-chancellors-chicago-bridge-ruling/"
+    }
+  ],
+  "chapters": {
+    "concept_at": "Start with the squeeze. What does a seller actually do?"
+  }
+}

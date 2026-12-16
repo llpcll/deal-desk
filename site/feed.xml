@@ -17,7 +17,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <copyright>The Deal Desk. AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 09:06:34 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:11:31 +0100</lastBuildDate>
+    <item>
+      <title>48. Getting the working capital back, or what Westinghouse bought for zero dollars</title>
+      <description>In twenty fifteen Westinghouse bought a nuclear builder for zero dollars, then argued over more than two and a half billion. This time round, working capital: when a seller tidies it up before a sale, how the buyer gets it back. Then Serica buys B-P's North Sea business. Transcript, visuals and quiz: https://llpcll.github.io/deal-desk/episode-48/ AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</description>
+      <content:encoded><![CDATA[<p>In twenty fifteen Westinghouse bought a nuclear builder for zero dollars, then argued over more than two and a half billion. This time round, working capital: when a seller tidies it up before a sale, how the buyer gets it back. Then Serica buys B-P&#x27;s North Sea business.</p><p>Transcript, visuals and the interactive quiz: <a href="https://llpcll.github.io/deal-desk/episode-48/">https://llpcll.github.io/deal-desk/episode-48/</a></p><p>AI-voiced: Marco and Sofia are fictional characters with AI-generated voices. Voices by Google Gemini.</p><p>Sources:</p><ul><li><a href="https://courts.delaware.gov/Opinions/Download.aspx?id=258840">Chicago Bridge &amp; Iron Co. N.V. v. Westinghouse Electric Co.: Delaware Supreme Court opinion, June 2017</a></li><li><a href="https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy">bp agrees sale of North Sea business to Serica Energy (bp press release, 13 December 2026)</a></li><li><a href="https://www.serica-energy.com/media/zphbcvte/serica-acquisition-of-bps-north-sea-business-final.pdf">Serica Energy: acquisition of bp&#x27;s North Sea business (announcement, 13 December 2026)</a></li><li><a href="https://corpgov.law.harvard.edu/2017/09/06/delaware-supreme-court-reverses-chancellors-chicago-bridge-ruling/">Delaware Supreme Court reverses Chancellor&#x27;s Chicago Bridge ruling (Harvard Law School Forum on Corporate Governance)</a></li></ul>]]></content:encoded>
+      <link>https://llpcll.github.io/deal-desk/episode-48/</link>
+      <guid isPermaLink="false">deal-desk-episode-48</guid>
+      <pubDate>Wed, 16 Dec 2026 12:11:31 +0100</pubDate>
+      <enclosure url="https://llpcll.github.io/deal-desk/audio/episode-48.mp3" length="8695565" type="audio/mpeg"/>
+      <itunes:author>The Deal Desk</itunes:author>
+      <itunes:duration>725</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>48</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://llpcll.github.io/deal-desk/cover.jpg"/>
+      <podcast:chapters url="https://llpcll.github.io/deal-desk/chapters/episode-48.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>47. When the model balances, or what Vista paid for Tibco's share count</title>
       <description>In twenty fourteen a spreadsheet counted four million Tibco shares twice, and every sum still worked. This time round, the three statements together: when the model balances, how you know it's right. Then Koç Holding buys most of Güntner. Transcript, visuals and quiz: https://llpcll.github.io/deal-desk/episode-47/ AI-voiced: Marco and Sofia are fictional characters with AI-generated voices.</description>

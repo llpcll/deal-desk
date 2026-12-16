@@ -1,0 +1,424 @@
+{
+  "id": "episode-48",
+  "title": "The Deal Desk, episode 48: Getting the working capital back, or what Westinghouse bought for zero dollars",
+  "hook": "In twenty fifteen Westinghouse bought a nuclear builder for zero dollars, then argued over more than two and a half billion. This time round, working capital: when a seller tidies it up before a sale, how the buyer gets it back. Then Serica buys B-P's North Sea business.",
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MARCO": "Sadaltager",
+    "SOFIA": "Autonoe"
+  },
+  "voice_version": "gemini-3.8-flash-tts|Sadaltager|a senior London mergers and acquisitions banker in his late thirties, presenting a finance podcast; slightly lower, deeper register than usual; measured, informative and authoritative, like an FT or Bloomberg presenter explaining to a smart listener; clear and composed, warm but never sarcastic, smug or casual|Autonoe|a curious young university student; bright and engaged, conversational|chunks-v2",
+  "rendered": "2026-12-16T12:11:27",
+  "duration": 724.53,
+  "audio": "episode-48.mp3",
+  "chunks": [
+    {
+      "words": 481,
+      "seconds": 194.3,
+      "expected": 192.4,
+      "attempts": 1,
+      "coverage": 0.955,
+      "transcribed_words": 479,
+      "script_words": 488,
+      "method": "whisper",
+      "lines_matched": 13,
+      "problems": []
+    },
+    {
+      "words": 481,
+      "seconds": 175.2,
+      "expected": 192.4,
+      "attempts": 1,
+      "coverage": 0.99,
+      "transcribed_words": 486,
+      "script_words": 487,
+      "method": "whisper",
+      "lines_matched": 14,
+      "problems": []
+    },
+    {
+      "words": 470,
+      "seconds": 179.3,
+      "expected": 188.0,
+      "attempts": 1,
+      "coverage": 0.948,
+      "transcribed_words": 465,
+      "script_words": 477,
+      "method": "whisper",
+      "lines_matched": 13,
+      "problems": []
+    },
+    {
+      "words": 437,
+      "seconds": 173.8,
+      "expected": 174.8,
+      "attempts": 1,
+      "coverage": 0.984,
+      "transcribed_words": 445,
+      "script_words": 443,
+      "method": "whisper",
+      "lines_matched": 9,
+      "problems": []
+    }
+  ],
+  "lines": [
+    {
+      "i": 0,
+      "speaker": "MARCO",
+      "text": "This is The Deal Desk, episode forty-eight. Last episode ended on a question. When a seller tidies up working capital before a sale, how does the buyer get it back? We start with a deal where the price was zero, and the argument was about more than two and a half billion dollars.",
+      "start": 0.46,
+      "end": 20.05
+    },
+    {
+      "i": 1,
+      "speaker": "SOFIA",
+      "text": "Zero?",
+      "start": 20.1,
+      "end": 21.2
+    },
+    {
+      "i": 2,
+      "speaker": "MARCO",
+      "text": "In October twenty fifteen, Westinghouse, the American nuclear company, agreed to buy Stone and Webster, the nuclear construction business of Chicago Bridge and Iron. Stone and Webster was building two nuclear power projects for Westinghouse, in Georgia and South Carolina, both far over budget, with lawsuits already flying over the extra costs. Westinghouse bought the builder for zero dollars and took on the projects' liabilities. The deal closed on the thirty-first of December.",
+      "start": 21.25,
+      "end": 53.21
+    },
+    {
+      "i": 3,
+      "speaker": "SOFIA",
+      "text": "Then what was there to argue about?",
+      "start": 53.26,
+      "end": 56.44
+    },
+    {
+      "i": 4,
+      "speaker": "MARCO",
+      "text": "The adjustment. The zero assumed Stone and Webster would hand over net working capital of one point one seven four billion dollars. That's the target, or the peg. After closing, the real figure would be measured, and the price would move dollar for dollar by the difference. Chicago Bridge and Iron calculated that Westinghouse owed it about four hundred and twenty-eight million dollars. Westinghouse calculated that it was owed two point one five billion.",
+      "start": 56.49,
+      "end": 87.35
+    },
+    {
+      "i": 5,
+      "speaker": "SOFIA",
+      "text": "On a price of zero. How?",
+      "start": 87.4,
+      "end": 90.33
+    },
+    {
+      "i": 6,
+      "speaker": "MARCO",
+      "text": "Westinghouse argued that Stone and Webster's accounts didn't follow American accounting rules, and that the true-up was the place to fix them. But in the contract, the seller's promises about the business ended at closing. In June twenty seventeen, the Delaware Supreme Court called the true-up a narrow remedy: it measures working capital the agreed way, with the same accounting, and can't reopen claims the buyer had given up. By then Westinghouse had filed for bankruptcy, crippled by those same projects.",
+      "start": 90.38,
+      "end": 121.39
+    },
+    {
+      "i": 7,
+      "speaker": "SOFIA",
+      "text": "So the lesson is: the buyer gets the working capital back through the true-up.",
+      "start": 121.44,
+      "end": 126.67
+    },
+    {
+      "i": 8,
+      "speaker": "MARCO",
+      "text": "First trap. The true-up gets back one thing: the difference between the working capital promised and the working capital delivered, measured the same way both times. Wrong accounting, hidden liabilities, a squeeze that's already inside the peg: those need other tools.",
+      "start": 126.72,
+      "end": 144.27
+    },
+    {
+      "i": 9,
+      "speaker": "SOFIA",
+      "text": "Start with the squeeze. What does a seller actually do?",
+      "start": 144.32,
+      "end": 148.82
+    },
+    {
+      "i": 10,
+      "speaker": "MARCO",
+      "text": "Three things, all legal. Chase customers to pay early. Pay suppliers late. Run stock down. Each one turns working capital into cash. And most private deals are priced cash free, debt free: the buyer agrees an enterprise value, the seller's debt is taken off, and the seller's cash is added on. So every euro squeezed out of working capital goes back to the seller, at closing.",
+      "start": 148.87,
+      "end": 174.21
+    },
+    {
+      "i": 11,
+      "speaker": "SOFIA",
+      "text": "Show me in numbers.",
+      "start": 174.26,
+      "end": 175.99
+    },
+    {
+      "i": 12,
+      "speaker": "MARCO",
+      "text": "Harbour, our company from the last three episodes. Customers owe it one hundred million euros, it holds sixty of stock, and it owes suppliers eighty. Net working capital: one hundred plus sixty minus eighty, so eighty million. A buyer agrees an enterprise value of six hundred million, cash free, debt free.",
+      "start": 176.04,
+      "end": 194.61
+    },
+    {
+      "i": 13,
+      "speaker": "SOFIA",
+      "text": "And the seller squeezes.",
+      "start": 195.13,
+      "end": 196.96
+    },
+    {
+      "i": 14,
+      "speaker": "MARCO",
+      "text": "In the months before completion, receivables fall to eighty-five, stock to fifty, and payables rise to eighty-five. Working capital is now fifty. Thirty million has turned into cash, and the cash goes to the seller.",
+      "start": 197.01,
+      "end": 211.43
+    },
+    {
+      "i": 15,
+      "speaker": "SOFIA",
+      "text": "But that's good for the buyer. Faster collections, less stock. A more efficient business.",
+      "start": 211.48,
+      "end": 217.26
+    },
+    {
+      "i": 16,
+      "speaker": "MARCO",
+      "text": "Second trap. Nothing in the business changed. Customers who paid early won't pay twice. Suppliers paid late want their money, and the stock has to be rebuilt. So after closing, the buyer puts thirty million back in from its own pocket. It paid six hundred, then thirty more.",
+      "start": 217.31,
+      "end": 234.41
+    },
+    {
+      "i": 17,
+      "speaker": "SOFIA",
+      "text": "So how does the buyer stop it?",
+      "start": 234.46,
+      "end": 236.91
+    },
+    {
+      "i": 18,
+      "speaker": "MARCO",
+      "text": "With a peg. The contract sets a normal level of working capital, say eighty. At completion you measure the real figure. Below the peg, the price falls by the shortfall. Above it, the price rises. Here: fifty against eighty, so the price falls by thirty. The seller took thirty out as cash, and gives thirty back through the price.",
+      "start": 236.96,
+      "end": 260.41
+    },
+    {
+      "i": 19,
+      "speaker": "SOFIA",
+      "text": "Then set the peg at the figure on the day you sign. That's the business you agreed to buy.",
+      "start": 260.46,
+      "end": 265.61
+    },
+    {
+      "i": 20,
+      "speaker": "MARCO",
+      "text": "Third trap. First, seasons: a toy maker holds piles of stock in October and very little in January. Peg it on a quiet month and the buyer pays for a business that needs more cash most of the year. Second, the seller knows the signing date too, and can tidy up before it. So the peg is usually the average of the last twelve months, with one-offs taken out. Bankers call it normalised working capital, and every million on it is a million on the price.",
+      "start": 265.66,
+      "end": 294.6
+    },
+    {
+      "i": 21,
+      "speaker": "SOFIA",
+      "text": "What else does the buyer have?",
+      "start": 294.65,
+      "end": 296.44
+    },
+    {
+      "i": 22,
+      "speaker": "MARCO",
+      "text": "Debt-like items. Some things look like working capital but behave like debt: overdue supplier invoices, bonuses earned but not yet paid, cash customers paid in advance. Bankers take them off the price, euro for euro, as if they were a loan. If the seller stretched suppliers all year, the twelve-month average carries the stretch and the peg won't see it. Calling the overdue invoices debt does.",
+      "start": 296.49,
+      "end": 321.49
+    },
+    {
+      "i": 23,
+      "speaker": "SOFIA",
+      "text": "And the locked box?",
+      "start": 321.54,
+      "end": 323.91
+    },
+    {
+      "i": 24,
+      "speaker": "MARCO",
+      "text": "The other way to set a price. Both sides agree a price on a balance sheet from a past date, the locked box date, with no true-up afterwards. From that date the business belongs economically to the buyer, and the seller promises nothing leaks out to it: no dividends, no fees, no payments outside the normal course. A squeeze after that date leaves the cash inside the business, for the buyer. The risk sits before it. If the seller tidied the locked box balance sheet, the price is built on it, and only due diligence before signing will catch it.",
+      "start": 323.96,
+      "end": 358.94
+    },
+    {
+      "i": 25,
+      "speaker": "MARCO",
+      "text": "What they'll ask you. First: what is a working capital peg, and why does a deal need one?",
+      "start": 358.99,
+      "end": 365.21
+    },
+    {
+      "i": 26,
+      "speaker": "SOFIA",
+      "text": "It's the working capital at signing. If there's less at completion, the buyer pays less.",
+      "start": 365.26,
+      "end": 370.2
+    },
+    {
+      "i": 27,
+      "speaker": "MARCO",
+      "text": "The mechanism is right, the peg is wrong. Strong answer: deals are priced cash free, debt free, for a business with a normal level of working capital. The peg is that normal level, usually a twelve-month average without one-offs, so seasons and pre-sale tidying don't move the price. The difference at completion is paid euro for euro, in either direction. Then show judgement: the peg is negotiated, because every million on it is a million on the price.",
+      "start": 370.72,
+      "end": 402.56
+    },
+    {
+      "i": 28,
+      "speaker": "SOFIA",
+      "text": "Second?",
+      "start": 402.61,
+      "end": 403.59
+    },
+    {
+      "i": 29,
+      "speaker": "MARCO",
+      "text": "You're the buyer. Locked box or completion accounts?",
+      "start": 403.64,
+      "end": 407.7
+    },
+    {
+      "i": 30,
+      "speaker": "SOFIA",
+      "text": "Locked box. The price is fixed, so nobody argues afterwards.",
+      "start": 407.75,
+      "end": 411.7
+    },
+    {
+      "i": 31,
+      "speaker": "MARCO",
+      "text": "That's why sellers like it. Strong answer: a buyer usually prefers completion accounts, because the price follows what's delivered. A locked box gives certainty, which helps a seller run an auction, and the buyer is protected against leakage. But the buyer carries the risk that the locked box balance sheet was tidied. Then add Westinghouse: completion accounts don't fix everything either. The true-up only measures working capital the agreed way.",
+      "start": 411.75,
+      "end": 439.94
+    },
+    {
+      "i": 32,
+      "speaker": "SOFIA",
+      "text": "Third?",
+      "start": 439.99,
+      "end": 440.53
+    },
+    {
+      "i": 33,
+      "speaker": "MARCO",
+      "text": "Before the sale, the seller stretched supplier payments from sixty days to ninety. What do you do?",
+      "start": 440.58,
+      "end": 447.61
+    },
+    {
+      "i": 34,
+      "speaker": "SOFIA",
+      "text": "Lower the multiple. The business is riskier than it looks.",
+      "start": 447.66,
+      "end": 451.26
+    },
+    {
+      "i": 35,
+      "speaker": "MARCO",
+      "text": "Wrong tool. The multiple prices earnings, and earnings didn't change. Strong answer: it's a cash problem, so fix it in euros. At sixty days, Harbour owes suppliers eighty million. At ninety, it owes one hundred and twenty. Forty million of the seller's cash came from suppliers, and the buyer will have to repay it. Build the peg on normal payment terms, or treat the extra forty as a debt-like item.",
+      "start": 451.31,
+      "end": 478.08
+    },
+    {
+      "i": 36,
+      "speaker": "SOFIA",
+      "text": "Deal of the day?",
+      "start": 478.13,
+      "end": 479.54
+    },
+    {
+      "i": 37,
+      "speaker": "MARCO",
+      "text": "A British one, with today's question inside it. On Sunday the thirteenth of December, B-P agreed to sell its North Sea business to Serica Energy, a North Sea producer listed in London. Serica gets interests in three production hubs, including Clair and Schiehallion, west of Shetland. They're expected to produce about eighty thousand barrels of oil equivalent a day, net, in twenty twenty-six, and about one thousand staff are in scope to transfer.",
+      "start": 479.59,
+      "end": 505.86
+    },
+    {
+      "i": 38,
+      "speaker": "SOFIA",
+      "text": "What's the price?",
+      "start": 505.91,
+      "end": 507.51
+    },
+    {
+      "i": 39,
+      "speaker": "MARCO",
+      "text": "Up to three point six billion dollars. Two point four five billion at completion, of which fifty million was paid as a deposit on signing, and up to one point one five billion more, depending on future production and project milestones. Serica also takes on decommissioning provisions of about one point three billion dollars: the cost of taking the platforms apart one day.",
+      "start": 507.56,
+      "end": 529.73
+    },
+    {
+      "i": 40,
+      "speaker": "SOFIA",
+      "text": "So Serica pays three point six billion.",
+      "start": 529.78,
+      "end": 532.36
+    },
+    {
+      "i": 41,
+      "speaker": "MARCO",
+      "text": "Up to. The one point one five billion depends on things that haven't happened, so the firm part is two point four five. And the decommissioning behaves like debt: a bill Serica will have to pay, even if about three quarters of it is expected after twenty forty. A debt-like item, like Harbour's overdue invoices.",
+      "start": 532.41,
+      "end": 549.86
+    },
+    {
+      "i": 42,
+      "speaker": "SOFIA",
+      "text": "Where's the working capital part?",
+      "start": 550.38,
+      "end": 553.34
+    },
+    {
+      "i": 43,
+      "speaker": "MARCO",
+      "text": "In the dates. The effective date is the first of July twenty twenty-six. Completion is expected by the end of twenty twenty-seven, after government and regulatory approvals.",
+      "start": 553.39,
+      "end": 565.19
+    },
+    {
+      "i": 44,
+      "speaker": "SOFIA",
+      "text": "So B-P keeps the oil money until the end of next year, and then Serica pays two point four five billion.",
+      "start": 565.24,
+      "end": 573.28
+    },
+    {
+      "i": 45,
+      "speaker": "MARCO",
+      "text": "Fourth trap. Economically, Serica has owned those interests since the first of July. The cash they produce until completion is credited to Serica, and Serica pays the balance after that credit. It's the locked box idea: a price fixed on a past date, and everything after it belongs to the buyer. The risk is the eighteen months in between: B-P runs the fields while the cash goes to someone else. So Serica relies on B-P's promise to keep operating safely and reliably until completion. The price is also subject to customary closing adjustments, which the announcements don't spell out, so we won't guess them.",
+      "start": 573.33,
+      "end": 613.52
+    },
+    {
+      "i": 46,
+      "speaker": "MARCO",
+      "text": "Quiz. For you listening. Question one: Harbour agrees an enterprise value of six hundred million euros, cash free and debt free, with a working capital peg of eighty million. At completion, working capital is fifty. What happens to the price? Question two: why is the peg usually a twelve-month average, rather than the figure on the signing date? Question three: in a locked box deal, which counts as leakage: a dividend paid to the seller after the locked box date, or working capital squeezed before it? Question four: a seller stretched supplier payments from sixty days to ninety, lifting payables from eighty million to one hundred and twenty. How should the buyer deal with it? Question five: Serica's deal has an effective date of the first of July twenty twenty-six. Who gets the cash the fields produce before completion?",
+      "start": 613.57,
+      "end": 665.39
+    },
+    {
+      "i": 47,
+      "speaker": "MARCO",
+      "text": "Pause here if you want to think it through.",
+      "start": 665.44,
+      "end": 667.3
+    },
+    {
+      "i": 48,
+      "speaker": "MARCO",
+      "text": "Answers. One: the price falls by thirty million euros, cancelling the thirty the seller took out as cash. Two: seasons, and tidying before the sale. Three: the dividend. A squeeze before the locked box date isn't leakage; diligence has to catch it. Four: in euros, not in the multiple. Treat the extra forty million as a debt-like item, or set the peg on normal payment terms. Five: Serica. The interim cash flows are credited to it at completion.",
+      "start": 667.35,
+      "end": 703.79
+    },
+    {
+      "i": 49,
+      "speaker": "SOFIA",
+      "text": "So when a seller hands over a tidy balance sheet, I don't admire it. I ask what normal looks like, and who keeps the difference.",
+      "start": 703.84,
+      "end": 712.79
+    },
+    {
+      "i": 50,
+      "speaker": "MARCO",
+      "text": "That's the advanced version. Tomorrow, episode forty-nine, the review: ten questions on the last six episodes, from who your adviser really works for to who keeps the working capital.",
+      "start": 712.84,
+      "end": 724.07
+    }
+  ]
+}
