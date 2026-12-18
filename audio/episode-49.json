@@ -1,0 +1,494 @@
+{
+  "id": "episode-49",
+  "title": "The Deal Desk, episode 49: Review, or what Caterpillar found when it counted Siwei's stock",
+  "hook": "In twenty twelve Caterpillar paid about six hundred and fifty-three million dollars for a Chinese mining equipment maker, then counted the stock. Six episodes of the second time round, in ten questions. Then Engie sells thirty percent of Storengy France, at a price nobody has published.",
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MARCO": "Sadaltager",
+    "SOFIA": "Autonoe"
+  },
+  "voice_version": "gemini-3.8-flash-tts|Sadaltager|a senior London mergers and acquisitions banker in his late thirties, presenting a finance podcast; slightly lower, deeper register than usual; measured, informative and authoritative, like an FT or Bloomberg presenter explaining to a smart listener; clear and composed, warm but never sarcastic, smug or casual|Autonoe|a curious young university student; bright and engaged, conversational|chunks-v2",
+  "rendered": "2026-12-18T05:42:35",
+  "duration": 681.2,
+  "audio": "episode-49.mp3",
+  "chunks": [
+    {
+      "words": 419,
+      "seconds": 153.7,
+      "expected": 167.6,
+      "attempts": 1,
+      "coverage": 0.949,
+      "transcribed_words": 422,
+      "script_words": 428,
+      "method": "whisper",
+      "lines_matched": 14,
+      "problems": []
+    },
+    {
+      "words": 458,
+      "seconds": 189.4,
+      "expected": 183.2,
+      "attempts": 1,
+      "coverage": 0.989,
+      "transcribed_words": 463,
+      "script_words": 466,
+      "method": "whisper",
+      "lines_matched": 21,
+      "problems": []
+    },
+    {
+      "words": 458,
+      "seconds": 166.2,
+      "expected": 183.2,
+      "attempts": 1,
+      "coverage": 0.925,
+      "transcribed_words": 452,
+      "script_words": 464,
+      "method": "whisper",
+      "lines_matched": 15,
+      "problems": []
+    },
+    {
+      "words": 455,
+      "seconds": 169.9,
+      "expected": 182.0,
+      "attempts": 1,
+      "coverage": 0.919,
+      "transcribed_words": 445,
+      "script_words": 458,
+      "method": "whisper",
+      "lines_matched": 11,
+      "problems": []
+    }
+  ],
+  "lines": [
+    {
+      "i": 0,
+      "speaker": "MARCO",
+      "text": "This is The Deal Desk, episode forty-nine. Review day: six episodes of going round again, from who your adviser works for to who keeps the working capital. Ten questions, no notes, and first a deal that touches almost all of them. If you're listening, answer before Sofia does.",
+      "start": 0.46,
+      "end": 19.54
+    },
+    {
+      "i": 1,
+      "speaker": "SOFIA",
+      "text": "Ten questions. Fine. Which deal?",
+      "start": 19.59,
+      "end": 21.8
+    },
+    {
+      "i": 2,
+      "speaker": "MARCO",
+      "text": "Caterpillar, the American maker of mining and construction machines. On the sixth of June twenty twelve, it completed its offer for Era Mining Machinery, the owner of Siwei, a maker of mining equipment based in Zhengzhou, in China. Reuters put the price at about six hundred and fifty-three million dollars.",
+      "start": 21.85,
+      "end": 39.58
+    },
+    {
+      "i": 3,
+      "speaker": "SOFIA",
+      "text": "And it went wrong.",
+      "start": 39.63,
+      "end": 40.93
+    },
+    {
+      "i": 4,
+      "speaker": "MARCO",
+      "text": "In November, as part of bringing Siwei into the group, Caterpillar's people counted the stock. What was in the warehouses didn't match what Siwei's books said was there. On the eighteenth of January twenty thirteen, Caterpillar announced what it called deliberate, multi-year, coordinated accounting misconduct, concealed at Siwei. Costs allocated so that profit was overstated. Revenue recognised early, and at times without support. It wrote off goodwill of about five hundred and eighty million dollars, or eighty-seven cents a share.",
+      "start": 40.98,
+      "end": 73.84
+    },
+    {
+      "i": 5,
+      "speaker": "SOFIA",
+      "text": "So Caterpillar lost five hundred and eighty million dollars in January.",
+      "start": 73.89,
+      "end": 77.79
+    },
+    {
+      "i": 6,
+      "speaker": "MARCO",
+      "text": "First trap. The write-off was non-cash. The money left in twenty twelve, when Caterpillar bought the shares. In January it recognised that most of the price had paid for value that wasn't there. And notice how the problem surfaced. Not in a spreadsheet, because the books agreed with themselves. A person counted the stock.",
+      "start": 77.84,
+      "end": 97.14
+    },
+    {
+      "i": 7,
+      "speaker": "SOFIA",
+      "text": "Did Caterpillar get anything back?",
+      "start": 97.19,
+      "end": 99.26
+    },
+    {
+      "i": 8,
+      "speaker": "MARCO",
+      "text": "Some. It still owed the sellers money from the deal. In May twenty thirteen the two sides settled, and Caterpillar's outstanding payments to the sellers were cut by one hundred and thirty-five million dollars, to twenty-nine and a half million. Reuters called it a cut in the purchase price.",
+      "start": 99.31,
+      "end": 115.83
+    },
+    {
+      "i": 9,
+      "speaker": "SOFIA",
+      "text": "Because it hadn't paid all of it yet.",
+      "start": 115.88,
+      "end": 118.15
+    },
+    {
+      "i": 10,
+      "speaker": "MARCO",
+      "text": "That's the week in one deal. The protection a buyer can count on is the money it still holds. Now the ten questions, on Harbour, our company from all six episodes. Question one, episode forty-three. Harbour's bank earns one percent of the price, paid on completion. The price rises from one billion euros to one point one billion. How much more does the bank earn?",
+      "start": 118.2,
+      "end": 142.39
+    },
+    {
+      "i": 11,
+      "speaker": "SOFIA",
+      "text": "One million. Against ten million for getting the deal done at all.",
+      "start": 142.44,
+      "end": 146.22
+    },
+    {
+      "i": 12,
+      "speaker": "MARCO",
+      "text": "Question two. Your bank's financing team wants to lend to one of the bidders. What do you do?",
+      "start": 146.27,
+      "end": 152.02
+    },
+    {
+      "i": 13,
+      "speaker": "SOFIA",
+      "text": "Put up a wall between the teams, and carry on.",
+      "start": 152.07,
+      "end": 154.06
+    },
+    {
+      "i": 14,
+      "speaker": "MARCO",
+      "text": "Second trap, and you made the same one last Saturday. A wall stops information. It does nothing about incentive. Tell the client first, keep separate teams, and let the client decide. That's El Paso.",
+      "start": 154.58,
+      "end": 168.67
+    },
+    {
+      "i": 15,
+      "speaker": "MARCO",
+      "text": "Question three, episode forty-four. Reported EBITDA one hundred million euros, adjusted one hundred and forty. Ten of restructuring that comes every year, ten of pay in shares, fifteen of savings not yet made, and five for a one-off legal settlement. And a five million insurance payout sits in other income. Diligence EBITDA?",
+      "start": 168.72,
+      "end": 190.63
+    },
+    {
+      "i": 16,
+      "speaker": "SOFIA",
+      "text": "Restructuring, shares and savings go. The settlement stays. One hundred and five.",
+      "start": 190.68,
+      "end": 195.88
+    },
+    {
+      "i": 17,
+      "speaker": "MARCO",
+      "text": "Third trap. Diligence works in both directions. The insurance payout also happens once, and it flattered profit, so it comes out too. One hundred.",
+      "start": 195.93,
+      "end": 206.23
+    },
+    {
+      "i": 18,
+      "speaker": "MARCO",
+      "text": "Question four. At ten times, what are those forty million of adjustments worth?",
+      "start": 206.28,
+      "end": 211.65
+    },
+    {
+      "i": 19,
+      "speaker": "SOFIA",
+      "text": "Four hundred million euros of price.",
+      "start": 211.7,
+      "end": 214.02
+    },
+    {
+      "i": 20,
+      "speaker": "MARCO",
+      "text": "Question five, episode forty-five. Enterprise value one billion, net debt three hundred, fifty of supply chain finance inside trade payables, and a pension deficit of forty. Equity value?",
+      "start": 214.07,
+      "end": 227.58
+    },
+    {
+      "i": 21,
+      "speaker": "SOFIA",
+      "text": "Six hundred and ten million. And the supply chain finance comes off once, not at ten times, because it's a debt, not profit.",
+      "start": 227.63,
+      "end": 234.26
+    },
+    {
+      "i": 22,
+      "speaker": "MARCO",
+      "text": "Question six. A customer claims one hundred million, and the notes call a loss possible, not probable. What do you do?",
+      "start": 234.31,
+      "end": 241.67
+    },
+    {
+      "i": 23,
+      "speaker": "SOFIA",
+      "text": "The lawyers say thirty percent, so take thirty off the price.",
+      "start": 241.72,
+      "end": 245.27
+    },
+    {
+      "i": 24,
+      "speaker": "MARCO",
+      "text": "Fourth trap. The outcome is zero or one hundred, never thirty, so an average is wrong either way. Strong answer: a specific indemnity from the sellers, backed by an escrow. Money held back, like the payments Caterpillar still owed.",
+      "start": 245.32,
+      "end": 261.09
+    },
+    {
+      "i": 25,
+      "speaker": "MARCO",
+      "text": "Question seven, episode forty-six. Operating cash flow ninety, capex thirty, ten of lease repayments sitting in financing, and twenty of working capital that won't come again. What can the buyer count on?",
+      "start": 261.14,
+      "end": 275.51
+    },
+    {
+      "i": 26,
+      "speaker": "SOFIA",
+      "text": "Ninety, minus thirty, minus ten, minus twenty. Thirty million.",
+      "start": 275.56,
+      "end": 280.12
+    },
+    {
+      "i": 27,
+      "speaker": "MARCO",
+      "text": "Question eight. A company books ten million of running costs as capital expenditure. What happens to free cash flow?",
+      "start": 280.17,
+      "end": 287.56
+    },
+    {
+      "i": 28,
+      "speaker": "SOFIA",
+      "text": "It goes up by ten.",
+      "start": 287.61,
+      "end": 288.69
+    },
+    {
+      "i": 29,
+      "speaker": "MARCO",
+      "text": "Fifth trap. Operating cash flow goes up by ten, because the payment has moved into investing. Free cash flow takes capex off again, so it doesn't change. That's WorldCom.",
+      "start": 288.74,
+      "end": 301.54
+    },
+    {
+      "i": 30,
+      "speaker": "MARCO",
+      "text": "Question nine, episode forty-seven. Harbour's revenue goes from five hundred to five hundred and fifty. Receivables should stay at twenty percent of revenue, but someone types ten. The model still balances. By how much is cash overstated?",
+      "start": 301.59,
+      "end": 318.05
+    },
+    {
+      "i": 31,
+      "speaker": "SOFIA",
+      "text": "Receivables fall forty-five instead of rising ten. So fifty-five. And the balance check stays green, because it only tests the wiring.",
+      "start": 318.1,
+      "end": 327.24
+    },
+    {
+      "i": 32,
+      "speaker": "MARCO",
+      "text": "Question ten, episode forty-eight. A working capital peg of eighty million, and fifty at completion. What happens to the price?",
+      "start": 327.29,
+      "end": 336.94
+    },
+    {
+      "i": 33,
+      "speaker": "SOFIA",
+      "text": "It falls by thirty, and the seller gives back through the price what it took out as cash.",
+      "start": 336.99,
+      "end": 342.47
+    },
+    {
+      "i": 34,
+      "speaker": "MARCO",
+      "text": "So where did you slip?",
+      "start": 342.52,
+      "end": 343.86
+    },
+    {
+      "i": 35,
+      "speaker": "SOFIA",
+      "text": "The wall. The insurance payout. The lawsuit. And capex.",
+      "start": 344.38,
+      "end": 349.14
+    },
+    {
+      "i": 36,
+      "speaker": "MARCO",
+      "text": "Four slips, one habit: you stopped at the first step. The wall, but not the incentive. The one-offs that hurt, but not the one that flattered. An average, for a claim that's all or nothing. One cash figure, not both. At Siwei, the first step said the books were fine. The second step was a person counting.",
+      "start": 349.19,
+      "end": 368.52
+    },
+    {
+      "i": 37,
+      "speaker": "MARCO",
+      "text": "What they'll ask you. First: tell me about a deal that went wrong after closing, and what you'd have done differently.",
+      "start": 368.57,
+      "end": 375.15
+    },
+    {
+      "i": 38,
+      "speaker": "SOFIA",
+      "text": "Caterpillar and Siwei. They should have done more due diligence.",
+      "start": 375.2,
+      "end": 379.7
+    },
+    {
+      "i": 39,
+      "speaker": "MARCO",
+      "text": "Every candidate says more due diligence. Strong answer: name the checks. Count the stock before signing, not after closing. Test how costs are allocated, and rebuild EBITDA line by line. Compare receivables with revenue over several years, because revenue booked early shows up there. Then keep part of the price back, through deferred payments or an escrow. That's where Caterpillar's one hundred and thirty-five million came from.",
+      "start": 379.75,
+      "end": 403.7
+    },
+    {
+      "i": 40,
+      "speaker": "SOFIA",
+      "text": "Second?",
+      "start": 403.75,
+      "end": 404.89
+    },
+    {
+      "i": 41,
+      "speaker": "MARCO",
+      "text": "A target's EBITDA grew thirty percent last year, and its operating cash flow didn't move. What do you ask?",
+      "start": 404.94,
+      "end": 411.22
+    },
+    {
+      "i": 42,
+      "speaker": "SOFIA",
+      "text": "Whether it cut capex to make the numbers look better.",
+      "start": 411.27,
+      "end": 414.65
+    },
+    {
+      "i": 43,
+      "speaker": "MARCO",
+      "text": "Capex sits in investing, so it can't explain operating cash flow. Strong answer: find where the profit went. First receivables: are customers paying more slowly, or is revenue booked early? Then stock: is it piling up, and does it exist? Then the adjustments: what's in EBITDA that never becomes cash? And look at several years, because one year can be timing, and three is a pattern.",
+      "start": 414.7,
+      "end": 437.98
+    },
+    {
+      "i": 44,
+      "speaker": "SOFIA",
+      "text": "Deal of the day?",
+      "start": 438.03,
+      "end": 439.39
+    },
+    {
+      "i": 45,
+      "speaker": "MARCO",
+      "text": "A French one, announced on Monday the fourteenth of December. Engie, the French energy group, agreed to sell thirty percent of Storengy France to the Caisse des Dépôts group, the French public financial institution. Engie calls it the country's leading underground gas storage operator, with more than seventy-five percent of French capacity across eleven regulated sites. Engie keeps the other seventy percent, and exclusive control. Closing is expected before the end of the first half of twenty twenty-seven.",
+      "start": 439.44,
+      "end": 470.28
+    },
+    {
+      "i": 46,
+      "speaker": "SOFIA",
+      "text": "The price?",
+      "start": 470.33,
+      "end": 471.71
+    },
+    {
+      "i": 47,
+      "speaker": "MARCO",
+      "text": "The deal values Storengy France at an enterprise value of four point nine billion euros, a premium of seven and a half percent to its regulated asset base. And Engie says the sale will reduce its net financial debt by one point three billion euros.",
+      "start": 471.76,
+      "end": 487.57
+    },
+    {
+      "i": 48,
+      "speaker": "SOFIA",
+      "text": "Thirty percent of four point nine billion is one point four seven billion. That's what the Caisse pays.",
+      "start": 487.62,
+      "end": 493.15
+    },
+    {
+      "i": 49,
+      "speaker": "MARCO",
+      "text": "Sixth trap, and it's the oldest one. Four point nine billion is the value of the whole business, debt included. The Caisse is buying thirty percent of the shares, so it pays for thirty percent of the equity, after Storengy France's debt. The announcement gives neither the debt nor the price.",
+      "start": 493.2,
+      "end": 510.44
+    },
+    {
+      "i": 50,
+      "speaker": "SOFIA",
+      "text": "Then the one point three billion is the price.",
+      "start": 510.96,
+      "end": 513.73
+    },
+    {
+      "i": 51,
+      "speaker": "MARCO",
+      "text": "It's the number Engie chose to publish. Engie keeps control, so it still consolidates all of Storengy France, debt included, and the reduction most likely comes from the cash it receives. But it's a fall in Engie's net debt, not a price, and the release doesn't break it down. Say it the way Engie does.",
+      "start": 513.78,
+      "end": 532.63
+    },
+    {
+      "i": 52,
+      "speaker": "SOFIA",
+      "text": "And seven and a half percent is a small premium.",
+      "start": 532.68,
+      "end": 535.63
+    },
+    {
+      "i": 53,
+      "speaker": "MARCO",
+      "text": "Seventh trap. It isn't a premium over a share price. Storengy France isn't listed. The regulated asset base is the value the energy regulator puts on the assets, the base on which it lets the company earn a return. Four point nine billion divided by one point zero seven five puts that base at about four and a half billion euros. That's my division, not Engie's figure.",
+      "start": 535.68,
+      "end": 559.08
+    },
+    {
+      "i": 54,
+      "speaker": "SOFIA",
+      "text": "Where's the rest of the week in it?",
+      "start": 559.13,
+      "end": 560.88
+    },
+    {
+      "i": 55,
+      "speaker": "MARCO",
+      "text": "In the stake. Thirty percent without control is episode forty-five: an investor in that position usually shows its share of the profit, and none of the debt. The debt stays where the control is.",
+      "start": 560.93,
+      "end": 572.61
+    },
+    {
+      "i": 56,
+      "speaker": "MARCO",
+      "text": "Quiz. For you listening. Question one: Harbour's adjusted EBITDA is one hundred and forty million euros, diligence takes it to one hundred, and the sector trades at ten times. How much price do the adjustments add? Question two: a company records ten million euros of running costs as capital expenditure. What happens to operating cash flow and to free cash flow? Question three: enterprise value one billion euros, net debt three hundred million, supply chain finance fifty, pension deficit forty. What's the equity value? Question four: a working capital peg of eighty million euros, and fifty at completion. What happens to the price? Question five: Storengy France has an enterprise value of four point nine billion euros, and the Caisse des Dépôts buys thirty percent. Is one point four seven billion what it pays?",
+      "start": 572.66,
+      "end": 628.12
+    },
+    {
+      "i": 57,
+      "speaker": "MARCO",
+      "text": "Pause here if you want to think it through.",
+      "start": 628.17,
+      "end": 630.0
+    },
+    {
+      "i": 58,
+      "speaker": "MARCO",
+      "text": "Answers. One: four hundred million euros, forty million of adjustments at ten times. Two: operating cash flow rises by ten, and free cash flow doesn't change. Three: six hundred and ten million euros. Four: it falls by thirty million, the shortfall against the peg. Five: no. Four point nine billion includes the debt, so the Caisse pays for thirty percent of the equity, and that price hasn't been published.",
+      "start": 630.05,
+      "end": 659.05
+    },
+    {
+      "i": 59,
+      "speaker": "SOFIA",
+      "text": "So the price I'm told is the first number. What's still held back, and who's owed what underneath it, are the ones that matter.",
+      "start": 659.1,
+      "end": 666.84
+    },
+    {
+      "i": 60,
+      "speaker": "MARCO",
+      "text": "That's six episodes in one sentence. Tomorrow, episode fifty, value again, and the question after equity value versus enterprise value: when someone buys a stake rather than the whole company, what exactly has it paid for?",
+      "start": 666.89,
+      "end": 680.74
+    }
+  ]
+}

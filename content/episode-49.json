@@ -1,0 +1,341 @@
+{
+  "visuals": [
+    {
+      "at": "it completed its offer for Era Mining Machinery",
+      "type": "tombstone",
+      "title": "The deal",
+      "kicker": "Completed acquisition",
+      "name": "Caterpillar / ERA Mining Machinery",
+      "sub": "Owner of Siwei, a mining equipment maker based in Zhengzhou, China",
+      "lines": [
+        "About $653m, as reported by Reuters"
+      ],
+      "date": "Completed 6 June 2012"
+    },
+    {
+      "at": "Caterpillar's outstanding payments to the sellers were cut",
+      "type": "keynumbers",
+      "title": "What Caterpillar paid, wrote off and got back",
+      "items": [
+        { "value": "$653m", "label": "price paid for ERA, June 2012", "approx": true },
+        { "value": "$580m", "label": "goodwill written off, January 2013 (non-cash)", "approx": true },
+        { "value": "$135m", "label": "cut in payments still owed to the sellers, May 2013" },
+        { "value": "$29.5m", "label": "left to pay after the settlement" }
+      ],
+      "note": "The misconduct came to light when a physical stock count didn't match Siwei's books. The protection that worked was money not yet paid."
+    },
+    {
+      "at": "Now the ten questions, on Harbour",
+      "type": "table",
+      "title": "The second time round, episodes 43 to 48",
+      "columns": ["Episode", "The question after the first one"],
+      "align": ["left", "left"],
+      "rows": [
+        ["43", "Who does your adviser really work for?"],
+        ["44", "Who checks adjusted profit?"],
+        ["45", "What sits off the balance sheet?"],
+        ["46", "Is the cash real?"],
+        ["47", "When the model balances, is it right?"],
+        ["48", "How does the buyer get the working capital back?"]
+      ]
+    },
+    {
+      "at": "Harbour's bank earns one percent of the price, paid on completion",
+      "type": "bars",
+      "title": "What the bank earns, at 1% on completion",
+      "unit": "€m",
+      "items": [
+        { "label": "From pushing the price up by €100m", "value": 1 },
+        { "label": "From getting the deal done at all", "value": 10 }
+      ],
+      "note": "Same direction as the client, different size. A wall between teams stops information, not this incentive."
+    },
+    {
+      "at": "Diligence works in both directions",
+      "type": "waterfall",
+      "title": "Harbour: from adjusted EBITDA to diligence EBITDA",
+      "unit": "€m",
+      "steps": [
+        { "label": "Sellers' adjusted EBITDA", "value": 140, "kind": "total" },
+        { "label": "Restructuring, booked every year", "value": 10, "kind": "subtract" },
+        { "label": "Pay in shares", "value": 10, "kind": "subtract" },
+        { "label": "Savings not yet made", "value": 15, "kind": "subtract" },
+        { "label": "One-off insurance payout", "value": 5, "kind": "subtract" },
+        { "label": "Diligence EBITDA", "value": 100, "kind": "total" }
+      ],
+      "note": "Hypothetical company. The €5m one-off legal settlement stays added back. At 10x, the €40m gap is €400m of price."
+    },
+    {
+      "at": "Question five, episode forty-five",
+      "type": "waterfall",
+      "title": "Harbour: from enterprise value to equity value",
+      "unit": "€m",
+      "steps": [
+        { "label": "Enterprise value", "value": 1000, "kind": "total" },
+        { "label": "Net debt", "value": 300, "kind": "subtract" },
+        { "label": "Supply chain finance", "value": 50, "kind": "subtract" },
+        { "label": "Pension deficit", "value": 40, "kind": "subtract" },
+        { "label": "Equity value", "value": 610, "kind": "total" }
+      ],
+      "note": "Debt-like items come off once, not at the multiple. The €100m lawsuit, possible but not probable, is better handled with an indemnity backed by an escrow."
+    },
+    {
+      "at": "Ninety, minus thirty, minus ten, minus twenty",
+      "type": "waterfall",
+      "title": "Harbour: the free cash flow a buyer can count on",
+      "unit": "€m",
+      "steps": [
+        { "label": "Operating cash flow", "value": 90, "kind": "total" },
+        { "label": "Capital expenditure", "value": 30, "kind": "subtract" },
+        { "label": "Lease repayments, in financing", "value": 10, "kind": "subtract" },
+        { "label": "One-off working capital release", "value": 20, "kind": "subtract" },
+        { "label": "Free cash flow to count on", "value": 30, "kind": "total" }
+      ]
+    },
+    {
+      "at": "Operating cash flow goes up by ten, because the payment has moved into investing",
+      "type": "table",
+      "title": "€10m of running costs booked as capex",
+      "columns": ["", "Change, €m"],
+      "align": ["left", "right"],
+      "rows": [
+        ["Operating cash flow", "+10"],
+        ["Capital expenditure", "+10"],
+        ["Free cash flow", "0"]
+      ],
+      "highlight": 2,
+      "highlightLabel": "unchanged",
+      "note": "The same cash has moved between sections. That was WorldCom's trick."
+    },
+    {
+      "at": "Receivables fall forty-five instead of rising ten",
+      "type": "table",
+      "title": "Harbour: one keystroke, and the model still balances",
+      "columns": ["€m", "Right (20% of revenue)", "Model (10%)"],
+      "align": ["left", "right", "right"],
+      "rows": [
+        ["Change in receivables", "+10", "−45"],
+        ["Effect on cash", "−10", "+45"],
+        ["Cash overstated by", "", "55"]
+      ],
+      "highlight": 2,
+      "highlightLabel": "the balance check stays green",
+      "note": "Revenue grows from €500m to €550m. The gap is the €45m the model shows coming in plus the €10m that should have gone out."
+    },
+    {
+      "at": "Question ten, episode forty-eight",
+      "type": "formula",
+      "title": "The working capital peg",
+      "formula": "Price adjustment = working capital at completion − peg = 50 − 80 = −€30m",
+      "note": "The seller gives back through the price what it took out as cash."
+    },
+    {
+      "at": "agreed to sell thirty percent of Storengy France",
+      "type": "tombstone",
+      "title": "Deal of the day",
+      "kicker": "Agreed minority stake sale",
+      "name": "Caisse des Dépôts / Storengy France",
+      "sub": "France's leading underground gas storage operator: more than 75% of national capacity, 11 regulated sites",
+      "lines": [
+        "30% sold by ENGIE, which keeps 70% and exclusive control",
+        "Closing expected before the end of the first half of 2027"
+      ],
+      "date": "Announced 14 December 2026"
+    },
+    {
+      "at": "The deal values Storengy France at an enterprise value",
+      "type": "keynumbers",
+      "title": "Storengy France in four numbers",
+      "items": [
+        { "value": "€4.9bn", "label": "enterprise value, 100% of the business" },
+        { "value": "7.5%", "label": "premium to the regulated asset base" },
+        { "value": "30%", "label": "stake sold to the Caisse des Dépôts group" },
+        { "value": "€1.3bn", "label": "expected fall in ENGIE's net financial debt" }
+      ]
+    },
+    {
+      "at": "Four point nine billion is the value of the whole business, debt included",
+      "type": "table",
+      "title": "Storengy France: what's published and what isn't",
+      "columns": ["", "Published?"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Enterprise value: €4.9bn", "Yes"],
+        ["Fall in ENGIE's net debt: €1.3bn", "Yes, but it isn't the price"],
+        ["Storengy France's debt", "No"],
+        ["Price paid for the 30% of the shares", "No"],
+        ["Regulated asset base: about €4.5bn", "Derived: €4.9bn ÷ 1.075"]
+      ],
+      "highlight": 3,
+      "highlightLabel": "what the Caisse actually pays",
+      "note": "€1.47bn is 30% of the enterprise value, not of the equity. The regulated asset base figure is Marco's division, not ENGIE's."
+    },
+    {
+      "at": "Quiz. For you listening",
+      "type": "quizcall",
+      "title": "Quiz",
+      "text": "Ten questions on the cards below the transcript, five of them read by Marco. Answer along, then hear his answers."
+    }
+  ],
+  "quiz": {
+    "pause_at": "Pause here if you want to think it through",
+    "answers_at": "Answers. One:",
+    "questions": [
+      {
+        "id": "q1",
+        "q": "Harbour's adjusted EBITDA is €140m, diligence takes it to €100m, and the sector trades at 10x. How much price do the adjustments add?",
+        "options": [
+          { "id": "a", "text": "€40m" },
+          { "id": "b", "text": "€400m" },
+          { "id": "c", "text": "€1.4bn" },
+          { "id": "d", "text": "€140m" }
+        ],
+        "correct": "b",
+        "explain": "€40m of adjustments at 10x is €400m of price: every euro added back to EBITDA is worth ten at the multiple.",
+        "explain_at": "One: four hundred million euros"
+      },
+      {
+        "id": "q2",
+        "q": "A company records €10m of running costs as capital expenditure. What happens to operating cash flow and free cash flow?",
+        "options": [
+          { "id": "a", "text": "Operating and free both up €10m" },
+          { "id": "b", "text": "Free up €10m, operating unchanged" },
+          { "id": "c", "text": "Neither changes, it's a relabel" },
+          { "id": "d", "text": "Operating up €10m, free unchanged" }
+        ],
+        "correct": "d",
+        "explain": "The payment moves from operating into investing, so operating cash flow rises by €10m. Free cash flow takes capex off again, so it doesn't change.",
+        "explain_at": "Free cash flow takes capex off again, so it doesn't change"
+      },
+      {
+        "id": "q3",
+        "q": "Enterprise value €1bn, net debt €300m, supply chain finance €50m, pension deficit €40m. What's the equity value?",
+        "options": [
+          { "id": "a", "text": "€610m" },
+          { "id": "b", "text": "€700m" },
+          { "id": "c", "text": "€200m" },
+          { "id": "d", "text": "€580m" }
+        ],
+        "correct": "a",
+        "explain": "€1bn minus €300m, €50m and €40m. The supply chain finance is a debt, so it comes off once, not at the multiple.",
+        "explain_at": "Three: six hundred and ten million euros"
+      },
+      {
+        "id": "q4",
+        "q": "The working capital peg is €80m, and working capital at completion is €50m. What happens to the price?",
+        "options": [
+          { "id": "a", "text": "It falls by €50m" },
+          { "id": "b", "text": "It rises by €30m" },
+          { "id": "c", "text": "It falls by €30m" },
+          { "id": "d", "text": "It falls by €80m" }
+        ],
+        "correct": "c",
+        "explain": "The shortfall against the peg is €30m, so the seller gives back through the price the cash it took out of working capital.",
+        "explain_at": "Four: it falls by thirty million"
+      },
+      {
+        "id": "q5",
+        "q": "Storengy France has an enterprise value of €4.9bn, and the Caisse des Dépôts buys 30%. What does the Caisse pay?",
+        "options": [
+          { "id": "a", "text": "30% of the €4.9bn enterprise value" },
+          { "id": "b", "text": "A share of the equity, undisclosed" },
+          { "id": "c", "text": "The €1.3bn cut in ENGIE's net debt" },
+          { "id": "d", "text": "The full €4.9bn enterprise value" }
+        ],
+        "correct": "b",
+        "explain": "€4.9bn is the whole business including debt. The Caisse pays for 30% of the equity, after the debt, and that price hasn't been published.",
+        "explain_at": "Four point nine billion is the value of the whole business, debt included"
+      },
+      {
+        "id": "q6",
+        "q": "Your bank advises a seller, and its financing team wants to lend to a bidder. What does an internal wall between the teams stop?",
+        "options": [
+          { "id": "a", "text": "The conflict of interest" },
+          { "id": "b", "text": "The bank's incentive to see that bidder win" },
+          { "id": "c", "text": "The flow of information" },
+          { "id": "d", "text": "The need to tell the client" }
+        ],
+        "correct": "c",
+        "explain": "A wall controls what people know, not what the bank gains. So you tell the client, keep separate teams, and let the client decide.",
+        "explain_at": "A wall stops information. It does nothing about incentive"
+      },
+      {
+        "id": "q7",
+        "q": "Revenue rises from €500m to €550m. Receivables should stay at 20% of revenue, but the model uses 10%, and it still balances. By how much is cash overstated?",
+        "options": [
+          { "id": "a", "text": "€45m" },
+          { "id": "b", "text": "€10m" },
+          { "id": "c", "text": "€35m" },
+          { "id": "d", "text": "€55m" }
+        ],
+        "correct": "d",
+        "explain": "The right answer is €10m going out; the model shows €45m coming in. The gap is €55m, and the balance check can't see it.",
+        "explain_at": "Receivables fall forty-five instead of rising ten"
+      },
+      {
+        "id": "q8",
+        "q": "In May 2013 Caterpillar got $135m back from the Siwei deal. How?",
+        "options": [
+          { "id": "a", "text": "It still owed the sellers part of the price" },
+          { "id": "b", "text": "Through a working capital true-up" },
+          { "id": "c", "text": "Its insurer paid out on the warranties" },
+          { "id": "d", "text": "The sellers refunded the goodwill write-off" }
+        ],
+        "correct": "a",
+        "explain": "The settlement cut Caterpillar's outstanding payments to the sellers by $135m, to $29.5m. The money a buyer still holds is the protection it can count on.",
+        "explain_at": "It still owed the sellers money from the deal"
+      },
+      {
+        "id": "q9",
+        "q": "A customer claims €100m, and the lawyers put the chance of losing at 30%. How should the buyer protect itself?",
+        "options": [
+          { "id": "a", "text": "Take the expected €30m off the price" },
+          { "id": "b", "text": "A specific indemnity backed by an escrow" },
+          { "id": "c", "text": "Ignore it, as no provision is booked" },
+          { "id": "d", "text": "Cut the price by the full €100m" }
+        ],
+        "correct": "b",
+        "explain": "The outcome is zero or €100m, not €30m, so an average is wrong either way. An indemnity backed by money held back pays only if the claim succeeds.",
+        "explain_at": "a specific indemnity from the sellers, backed by an escrow"
+      },
+      {
+        "id": "q10",
+        "q": "Reported EBITDA €100m, adjusted €140m: €10m of yearly restructuring, €10m of pay in shares, €15m of unmade savings and a €5m one-off settlement added back. A €5m one-off insurance payout sits in other income. Diligence EBITDA?",
+        "options": [
+          { "id": "a", "text": "€105m" },
+          { "id": "b", "text": "€140m" },
+          { "id": "c", "text": "€100m" },
+          { "id": "d", "text": "€110m" }
+        ],
+        "correct": "c",
+        "explain": "Reverse the restructuring, share pay and savings to get €105m, then take out the insurance payout, a one-off that flattered profit: €100m.",
+        "explain_at": "Diligence works in both directions"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "ENGIE group sells 30% of Storengy France to the Caisse des Dépôts group (ENGIE press release, 14 December 2026)",
+      "url": "https://en.newsroom.engie.com/news/engie-group-sells-30-of-storengy-france-to-the-caisse-des-depots-group-9124c-314df.html"
+    },
+    {
+      "label": "Caterpillar: goodwill impairment related to Siwei (press release, Form 8-K exhibit 99.1, 18 January 2013)",
+      "url": "https://sec.gov/Archives/edgar/data/18230/000001823013000041/pressrelease_ex9911.htm"
+    },
+    {
+      "label": "Caterpillar completes tender offer for ERA Mining Machinery (press release, 6 June 2012)",
+      "url": "https://prnewswire.com/news-releases/caterpillar-completes-tender-offer-for-era-mining-machinery-limited-including-their-siwei-subsidiary-157603875.html"
+    },
+    {
+      "label": "Caterpillar says settles Siwei deal with cut in purchase price (Reuters, via Fox Business)",
+      "url": "https://www.foxbusiness.com/markets/caterpillar-says-settles-siwei-deal-with-cut-in-purchase-price"
+    },
+    {
+      "label": "Engie sells 30% of Storengy France to Caisse des Dépôts (Reuters, via Euronext)",
+      "url": "https://live.euronext.com/en/financial-news/engie-sells-30-storengy-france-caisse-depots"
+    }
+  ],
+  "chapters": {
+    "concept_at": "Now the ten questions, on Harbour"
+  }
+}
