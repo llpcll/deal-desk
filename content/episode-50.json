@@ -1,0 +1,263 @@
+{
+  "visuals": [
+    {
+      "at": "agreed to put in two billion dollars more",
+      "type": "tombstone",
+      "title": "The deal",
+      "kicker": "Minority investment",
+      "name": "SoftBank / WeWork",
+      "sub": "A further $2bn from SoftBank, already a large shareholder",
+      "lines": [
+        "Half new shares, half bought from earlier investors",
+        "Post-money valuation of $47bn"
+      ],
+      "date": "January 2019"
+    },
+    {
+      "at": "valued WeWork at about eight billion dollars",
+      "type": "bars",
+      "title": "WeWork in one year: three numbers for the whole company",
+      "unit": "$bn",
+      "items": [
+        { "label": "January 2019: SoftBank round, post-money", "value": 47 },
+        { "label": "September 2019: listing considered at as low as", "value": 10 },
+        { "label": "October 2019: SoftBank takes control", "value": 8, "approx": true }
+      ],
+      "note": "The $47bn was a small stake's price per share multiplied by every share. Nobody paid it for the whole company."
+    },
+    {
+      "at": "three questions about any stake",
+      "type": "steps",
+      "title": "Three questions about any stake",
+      "items": [
+        { "label": "What does it imply?", "detail": "Price ÷ stake gives the equity value of all the shares; add net debt for enterprise value" },
+        { "label": "Where does the money go?", "detail": "Secondary: to the selling shareholders. Primary: into the company" },
+        { "label": "What does it buy?", "detail": "A share of what's paid out, plus the rights in the contract" }
+      ]
+    },
+    {
+      "at": "Divide the price by the stake",
+      "type": "formula",
+      "title": "The implied value of a stake",
+      "formula": "Implied equity value = price paid ÷ stake = €120m ÷ 20% = €600m",
+      "note": "Harbour, a hypothetical company. The result is the value of all the shares, after the debt."
+    },
+    {
+      "at": "Add it, and the implied enterprise value is nine hundred",
+      "type": "waterfall",
+      "title": "Harbour: from a stake price to enterprise value",
+      "unit": "€m",
+      "steps": [
+        { "label": "Implied equity value (€120m for 20%)", "value": 600, "kind": "total" },
+        { "label": "Net debt", "value": 300, "kind": "add" },
+        { "label": "Implied enterprise value", "value": 900, "kind": "total" }
+      ],
+      "note": "The investor bought shares, and shares come after the debt."
+    },
+    {
+      "at": "Take it out, and the pre-money valuation",
+      "type": "table",
+      "title": "Harbour: €100m of new money for 20%",
+      "columns": ["", "€m"],
+      "align": ["left", "right"],
+      "rows": [
+        ["Post-money valuation (100 ÷ 20%)", "500"],
+        ["Less the investor's own cash", "−100"],
+        ["Pre-money valuation", "400"]
+      ],
+      "highlight": 2,
+      "highlightLabel": "what the business was worth before",
+      "note": "In a primary investment the money goes into the company, so the post-money value includes it."
+    },
+    {
+      "at": "Two billion in the headline, one billion for WeWork",
+      "type": "keynumbers",
+      "title": "SoftBank's January 2019 round",
+      "items": [
+        { "value": "$2bn", "label": "headline investment" },
+        { "value": "$1bn", "label": "primary: new shares, money into WeWork", "approx": true },
+        { "value": "$1bn", "label": "secondary: shares bought from earlier investors", "approx": true },
+        { "value": "$47bn", "label": "post-money valuation" }
+      ],
+      "note": "TechCrunch reported the $2bn would be split evenly between primary and secondary shares."
+    },
+    {
+      "at": "Three bands, roughly.",
+      "type": "table",
+      "title": "How a stake shows up in the buyer's accounts",
+      "columns": ["Stake", "Usually", "What the buyer shows"],
+      "align": ["left", "left", "left"],
+      "rows": [
+        ["Under about 20%", "Investment", "Dividends, or the change in value"],
+        ["About 20% to 50%", "Significant influence", "Equity method: share of net profit, one line below operating profit"],
+        ["50:50, neither decides alone", "Joint control", "Usually the equity method too"],
+        ["Over 50%", "Control", "100% consolidated, with a non-controlling interest"]
+      ],
+      "note": "Rough thresholds: what counts is control and influence, not the percentage alone."
+    },
+    {
+      "at": "None of the supplier's EBITDA is in Harbour's",
+      "type": "keynumbers",
+      "title": "Harbour's 40% stake in a supplier",
+      "items": [
+        { "value": "0%", "label": "of the supplier's EBITDA inside Harbour's EBITDA" }
+      ],
+      "note": "Harbour shows its share of the supplier's net profit, below EBITDA. So the stake is valued separately and comes off on the equity value to enterprise value bridge."
+    },
+    {
+      "at": "signed an agreement on the government's behalf",
+      "type": "tombstone",
+      "title": "Deal of the day",
+      "kicker": "Agreed stake purchase",
+      "name": "KfW for the German government / KNDS",
+      "sub": "Franco-German maker of the Leopard 2 tank, formed in 2015 from Krauss-Maffei Wegmann and Nexter",
+      "lines": [
+        "50% bought from the German owner side",
+        "France keeps its 50% through its state shareholding agency"
+      ],
+      "date": "Signed 18 December 2026"
+    },
+    {
+      "at": "Reuters reported about six point six billion euros",
+      "type": "keynumbers",
+      "title": "KNDS in four numbers",
+      "items": [
+        { "value": "50%", "label": "stake bought by KfW for the German government" },
+        { "value": "€6.6bn", "label": "price reported by Reuters; not published by the government", "approx": true },
+        { "value": "€4.4bn", "label": "KNDS revenue, 2025" },
+        { "value": "11,000", "label": "employees", "approx": true }
+      ]
+    },
+    {
+      "at": "That's an implied equity value, and it's my multiplication",
+      "type": "table",
+      "title": "KNDS: what's published and what isn't",
+      "columns": ["", "Status"],
+      "align": ["left", "left"],
+      "rows": [
+        ["Price for 50%: about €6.6bn", "Reported by Reuters"],
+        ["Implied equity value: about €13.2bn", "Derived: €6.6bn ÷ 50%"],
+        ["KNDS's debt and cash", "Not published"],
+        ["Enterprise value", "Can't be derived"],
+        ["Cash to KNDS itself", "None: a secondary sale"]
+      ],
+      "highlight": 1,
+      "highlightLabel": "Marco's multiplication",
+      "note": "€13.2bn ÷ €4.4bn of revenue mixes equity value with a figure that belongs to all funders. Revenue multiples need enterprise value."
+    },
+    {
+      "at": "The government's first plan was forty percent",
+      "type": "bars",
+      "title": "From a minority to equal footing",
+      "unit": "%",
+      "items": [
+        { "label": "Germany's first plan", "value": 40 },
+        { "label": "Germany, as signed", "value": 50 },
+        { "label": "France, through its state agency", "value": 50 }
+      ],
+      "note": "Fifty-fifty usually means joint control: neither side decides alone, and each can block the other."
+    },
+    {
+      "at": "Quiz. For you listening",
+      "type": "quizcall",
+      "title": "Quiz",
+      "text": "Five questions. Answer along on the cards below the transcript, then hear Marco's answers."
+    }
+  ],
+  "quiz": {
+    "pause_at": "Pause here if you want to think it through",
+    "answers_at": "Answers.",
+    "questions": [
+      {
+        "id": "q1",
+        "q": "An investor buys 20% of Harbour's existing shares for €120m. Harbour has net debt of €300m. What are the implied equity value and enterprise value?",
+        "options": [
+          { "id": "a", "text": "€600m equity, €300m EV" },
+          { "id": "b", "text": "€600m equity, €900m EV" },
+          { "id": "c", "text": "€600m EV, €300m equity" },
+          { "id": "d", "text": "€120m equity, €420m EV" }
+        ],
+        "correct": "b",
+        "explain": "€120m ÷ 20% gives €600m for all the shares, which sit after the debt. Add €300m of net debt for an enterprise value of €900m.",
+        "explain_at": "Add it, and the implied enterprise value is nine hundred"
+      },
+      {
+        "id": "q2",
+        "q": "An investor puts €100m of new money into a company for 20% after the deal. What are the pre-money and post-money valuations?",
+        "options": [
+          { "id": "a", "text": "Pre €500m, post €600m" },
+          { "id": "b", "text": "Pre €500m, post €500m" },
+          { "id": "c", "text": "Pre €400m, post €400m" },
+          { "id": "d", "text": "Pre €400m, post €500m" }
+        ],
+        "correct": "d",
+        "explain": "€100m ÷ 20% is €500m after the money arrives. Take out the investor's own €100m and the business was worth €400m before.",
+        "explain_at": "Take it out, and the pre-money valuation"
+      },
+      {
+        "id": "q3",
+        "q": "Of SoftBank's $2bn investment in WeWork in January 2019, roughly how much went into WeWork itself?",
+        "options": [
+          { "id": "a", "text": "About $1bn" },
+          { "id": "b", "text": "The full $2bn" },
+          { "id": "c", "text": "About $0.5bn" },
+          { "id": "d", "text": "About $1.5bn" }
+        ],
+        "correct": "a",
+        "explain": "The round was split evenly: about $1bn of new shares, and about $1bn of shares bought from earlier investors, which went to them, not the company.",
+        "explain_at": "Two billion in the headline, one billion for WeWork"
+      },
+      {
+        "id": "q4",
+        "q": "Harbour owns 40% of a supplier. How does the supplier show up in Harbour's EBITDA?",
+        "options": [
+          { "id": "a", "text": "As 40% of the supplier's EBITDA" },
+          { "id": "b", "text": "In full, with a minority interest" },
+          { "id": "c", "text": "Not at all; profit share sits below it" },
+          { "id": "d", "text": "As dividends received in the year" }
+        ],
+        "correct": "c",
+        "explain": "A 40% stake usually means the equity method: one line for Harbour's share of net profit, below EBITDA. That's why the stake is valued separately.",
+        "explain_at": "None of the supplier's EBITDA is in Harbour's"
+      },
+      {
+        "id": "q5",
+        "q": "Germany reportedly pays about €6.6bn for 50% of KNDS, which had €4.4bn of revenue in 2025. What is the €13.2bn you get by grossing up the price?",
+        "options": [
+          { "id": "a", "text": "KNDS's enterprise value" },
+          { "id": "b", "text": "Implied equity value" },
+          { "id": "c", "text": "The cash KNDS receives" },
+          { "id": "d", "text": "A 3x EV / revenue multiple" }
+        ],
+        "correct": "b",
+        "explain": "€6.6bn ÷ 50% values all the shares, after the debt. Without KNDS's debt and cash you can't reach enterprise value, so a revenue multiple can't be computed.",
+        "explain_at": "That's an implied equity value, and it's my multiplication"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Vertragsunterzeichnung zum Einstieg des Bundes bei KNDS (Federal Ministry of Defence press release, 18 December 2026)",
+      "url": "https://www.bmvg.de/de/presse/einstieg-bundesregierung-knds-6185690"
+    },
+    {
+      "label": "Bund steigt mit 50 Prozent beim Rüstungskonzern KNDS ein (Berliner Zeitung, citing Reuters on the price)",
+      "url": "https://www.berliner-zeitung.de/article/bund-steigt-mit-50-prozent-bei-knds-ein-10717439"
+    },
+    {
+      "label": "For SoftBank, no majority stake in WeWork as it scales down talks to $2 billion (TechCrunch, 7 January 2019)",
+      "url": "https://techcrunch.com/2019/01/07/for-softbank-no-majority-stake-in-wework-as-it-scales-down-talks-from-a-new-16-billion-investment-to-2-billion"
+    },
+    {
+      "label": "IPO postponed: WeWork is not going public, for now (Al Jazeera, 30 September 2019)",
+      "url": "https://www.aljazeera.com/amp/economy/2019/9/30/ipo-postponed-wework-is-not-going-public-for-now"
+    },
+    {
+      "label": "SoftBank takes control of WeWork as part of bailout (Bloomberg, via WealthManagement.com)",
+      "url": "https://www.wealthmanagement.com/investing-strategies/softbank-takes-control-of-wework-as-part-of-bailout-adam-neumann-to-leave-board"
+    }
+  ],
+  "chapters": {
+    "concept_at": "Harbour, our company from the last few episodes"
+  }
+}
